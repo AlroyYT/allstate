@@ -1,0 +1,741 @@
+09/28/2021 02:45:23 PM INFO [poll] : [123456789] POLL Request: from 10.0.0.1:50000, method = GET, path = /consumers/group1/instances/consumer1/records
+09/28/2021 02:45:23 PM DEBUG HttpUtils : [123456789] Response: body = {"topic":"trip_summary","partition":0,"offset":1024}
+09/28/2021 02:45:23 PM INFO [poll] : [123456789] POLL Response: statusCode = 200, message = OK
+09/28/2021 02:45:23 PM INFO [poll] : [123456789] POLL Request: from 10.0.0.1:50000, method = GET, path = /consumers/group1/instances/consumer1/records
+09/28/2021 02:45:23 PM DEBUG HttpUtils : [123456789] Response: body = {"topic":"trip_summary","partition":0,"offset":1024}
+09/28/2021 02:45:23 PM INFO [poll] : [123456789] POLL Response: statusCode = 200, message = OK
+09/28/2021 03:10:05 PM INFO [poll] : [555000111] POLL Request: from 10.0.0.5:4040, method = GET, path = /consumers/mobile_app/instances/user_session_1/records
+09/28/2021 03:10:05 PM DEBUG HttpUtils : [555000111] Response: body = {"tripId":"TX998877","geoPointArray":[[41.87,-87.62],[41.88,-87.63]],"latitude":41.87,"longitude":-87.62,"status":"COMPLETE"}
+09/28/2021 03:10:05 PM INFO [poll] : [555000111] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:00:01 PM INFO [poll] : [100000001] POLL Request: from 192.168.1.50:12345, method = GET, path = /consumers/standard_group/instances/user_01/records
+09/28/2021 04:00:01 PM DEBUG HttpUtils : [100000001] Response: body = {"tripId":"TRIP_A100","status":"STARTED","vehicle_id":"V-123"}
+09/28/2021 04:00:01 PM INFO [poll] : [100000001] POLL Response: statusCode = 200, message = OK
+
+09/28/2021 04:05:10 PM INFO [poll] : [200000002] POLL Request: from 10.0.0.99:8080, method = GET, path = /consumers/tracking_app/instances/driver_X/records
+09/28/2021 04:05:10 PM DEBUG HttpUtils : [200000002] Response: body = {"tripId":"TRIP_B200","geoPointArray":[[34.05,-118.24],[34.06,-118.25]],"latitude":34.05,"longitude":-118.24,"speed":65,"fuel_level":80}
+09/28/2021 04:05:10 PM INFO [poll] : [200000002] POLL Response: statusCode = 200, message = OK
+
+09/28/2021 04:10:25 PM INFO [poll] : [300000003] POLL Request: from 172.16.0.5:9999, method = GET, path = /consumers/missing_group/instances/ghost_user/records
+09/28/2021 04:10:25 PM DEBUG HttpUtils : [300000003] Response: body = {"error_code":"404","message":"Consumer instance not found","requestId":"req-abc-123"}
+09/28/2021 04:10:25 PM INFO [poll] : [300000003] POLL Response: statusCode = 404, message = Not Found
+
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"END"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:05:10 PM INFO [poll] : [200000002] POLL Request: from 10.0.0.99:8080, method = GET, path = /consumers/tracking_app/instances/driver_X/records
+09/28/2021 04:05:10 PM DEBUG HttpUtils : [200000002] Response: body = {"tripId":"TRIP_B200","geoPointArray":[[34.05,-118.24],[34.06,-118.25]],"latitude":34.05,"longitude":-118.24,"speed":65,"fuel_level":80}
+09/28/2021 04:05:10 PM INFO [poll] : [200000002] POLL Response: statusCode = 200, message = OK
+
+09/28/2021 04:10:25 PM INFO [poll] : [300000003] POLL Request: from 172.16.0.5:9999, method = GET, path = /consumers/missing_group/instances/ghost_user/records
+09/28/2021 04:10:25 PM DEBUG HttpUtils : [300000003] Response: body = {"error_code":"404","message":"Consumer instance not found","requestId":"req-abc-123"}
+09/28/2021 04:10:25 PM INFO [poll] : [300000003] POLL Response: statusCode = 404, message = Not Found
+
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"END"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:05:10 PM INFO [poll] : [200000002] POLL Request: from 10.0.0.99:8080, method = GET, path = /consumers/tracking_app/instances/driver_X/records
+09/28/2021 04:05:10 PM DEBUG HttpUtils : [200000002] Response: body = {"tripId":"TRIP_B200","geoPointArray":[[34.05,-118.24],[34.06,-118.25]],"latitude":34.05,"longitude":-118.24,"speed":65,"fuel_level":80}
+09/28/2021 04:05:10 PM INFO [poll] : [200000002] POLL Response: statusCode = 200, message = OK
+
+09/28/2021 04:10:25 PM INFO [poll] : [300000003] POLL Request: from 172.16.0.5:9999, method = GET, path = /consumers/missing_group/instances/ghost_user/records
+09/28/2021 04:10:25 PM DEBUG HttpUtils : [300000003] Response: body = {"error_code":"404","message":"Consumer instance not found","requestId":"req-abc-123"}
+09/28/2021 04:10:25 PM INFO [poll] : [300000003] POLL Response: statusCode = 404, message = Not Found
+
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"END"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:05:10 PM INFO [poll] : [200000002] POLL Request: from 10.0.0.99:8080, method = GET, path = /consumers/tracking_app/instances/driver_X/records
+09/28/2021 04:05:10 PM DEBUG HttpUtils : [200000002] Response: body = {"tripId":"TRIP_B200","geoPointArray":[[34.05,-118.24],[34.06,-118.25]],"latitude":34.05,"fuel_level":80,"speed":65}
+09/28/2021 04:05:10 PM INFO [poll] : [200000002] POLL Response: statusCode = 200, message = OK
+
+09/28/2021 04:10:25 PM INFO [poll] : [300000003] POLL Request: from 172.16.0.5:9999, method = GET, path = /consumers/missing_group/instances/ghost_user/records
+09/28/2021 04:10:25 PM DEBUG HttpUtils : [300000003] Response: body = {"error_code":"404","message":"Consumer instance not found","requestId":"req-abc-123"}
+09/28/2021 04:10:25 PM INFO [poll] : [300000003] POLL Response: statusCode = 404, message = Not Found
+
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:05:10 PM INFO [poll] : [200000002] POLL Request: from 10.0.0.99:8080, method = GET, path = /consumers/tracking_app/instances/driver_X/records
+09/28/2021 04:05:10 PM DEBUG HttpUtils : [200000002] Response: body = {"tripId":"TRIP_B200","geoPointArray":[[34.05,-118.24],[34.06,-118.25]],"latitude":34.05,"fuel_level":80,"speed":65}
+09/28/2021 04:05:10 PM INFO [poll] : [200000002] POLL Response: statusCode = 200, message = OK
+
+09/28/2021 04:10:25 PM INFO [poll] : [300000003] POLL Request: from 172.16.0.5:9999, method = GET, path = /consumers/missing_group/instances/ghost_user/records
+09/28/2021 04:10:25 PM DEBUG HttpUtils : [300000003] Response: body = {"error_code":"404","message":"Consumer instance not found","requestId":"req-abc-123"}
+09/28/2021 04:10:25 PM INFO [poll] : [300000003] POLL Response: statusCode = 404, message = Not Found
+
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:05:10 PM INFO [poll] : [200000002] POLL Request: from 10.0.0.99:8080, method = GET, path = /consumers/tracking_app/instances/driver_X/records
+09/28/2021 04:05:10 PM DEBUG HttpUtils : [200000002] Response: body = {"tripId":"TRIP_B200","geoPointArray":[[34.05,-118.24],[34.06,-118.25]],"latitude":34.05,"fuel_level":80,"speed":65}
+09/28/2021 04:05:10 PM INFO [poll] : [200000002] POLL Response: statusCode = 200, message = OK
+
+09/28/2021 04:10:25 PM INFO [poll] : [300000003] POLL Request: from 172.16.0.5:9999, method = GET, path = /consumers/missing_group/instances/ghost_user/records
+09/28/2021 04:10:25 PM DEBUG HttpUtils : [300000003] Response: body = {"error_code":"404","message":"Consumer instance not found","requestId":"req-abc-123"}
+09/28/2021 04:10:25 PM INFO [poll] : [300000003] POLL Response: statusCode = 404, message = Not Found
+
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:05:10 PM INFO [poll] : [200000002] POLL Request: from 10.0.0.99:8080, method = GET, path = /consumers/tracking_app/instances/driver_X/records
+09/28/2021 04:05:10 PM DEBUG HttpUtils : [200000002] Response: body = {"tripId":"TRIP_B200","geoPointArray":[[34.05,-118.24],[34.06,-118.25]],"latitude":34.05,"fuel_level":80,"speed":65}
+09/28/2021 04:05:10 PM INFO [poll] : [200000002] POLL Response: statusCode = 200, message = OK
+
+09/28/2021 04:10:25 PM INFO [poll] : [300000003] POLL Request: from 172.16.0.5:9999, method = GET, path = /consumers/missing_group/instances/ghost_user/records
+09/28/2021 04:10:25 PM DEBUG HttpUtils : [300000003] Response: body = {"error_code":"404","message":"Consumer instance not found","requestId":"req-abc-123"}
+09/28/2021 04:10:25 PM INFO [poll] : [300000003] POLL Response: statusCode = 404, message = Not Found
+
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:05:10 PM INFO [poll] : [200000002] POLL Request: from 10.0.0.99:8080, method = GET, path = /consumers/tracking_app/instances/driver_X/records
+09/28/2021 04:05:10 PM DEBUG HttpUtils : [200000002] Response: body = {"tripId":"TRIP_B200","geoPointArray":[[34.05,-118.24],[34.06,-118.25]],"latitude":34.05,"fuel_level":80,"speed":65}
+09/28/2021 04:05:10 PM INFO [poll] : [200000002] POLL Response: statusCode = 200, message = OK
+
+09/28/2021 04:10:25 PM INFO [poll] : [300000003] POLL Request: from 172.16.0.5:9999, method = GET, path = /consumers/missing_group/instances/ghost_user/records
+09/28/2021 04:10:25 PM DEBUG HttpUtils : [300000003] Response: body = {"error_code":"404","message":"Consumer instance not found","requestId":"req-abc-123"}
+09/28/2021 04:10:25 PM INFO [poll] : [300000003] POLL Response: statusCode = 404, message = Not Found
+
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:05:10 PM INFO [poll] : [200000002] POLL Request: from 10.0.0.99:8080, method = GET, path = /consumers/tracking_app/instances/driver_X/records
+09/28/2021 04:05:10 PM DEBUG HttpUtils : [200000002] Response: body = {"tripId":"TRIP_B200","geoPointArray":[[34.05,-118.24],[34.06,-118.25]],"latitude":34.05,"fuel_level":80,"speed":65}
+09/28/2021 04:05:10 PM INFO [poll] : [200000002] POLL Response: statusCode = 200, message = OK
+
+09/28/2021 04:10:25 PM INFO [poll] : [300000003] POLL Request: from 172.16.0.5:9999, method = GET, path = /consumers/missing_group/instances/ghost_user/records
+09/28/2021 04:10:25 PM DEBUG HttpUtils : [300000003] Response: body = {"error_code":"404","message":"Consumer instance not found","requestId":"req-abc-123"}
+09/28/2021 04:10:25 PM INFO [poll] : [300000003] POLL Response: statusCode = 404, message = Not Found
+
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:05:10 PM INFO [poll] : [200000002] POLL Request: from 10.0.0.99:8080, method = GET, path = /consumers/tracking_app/instances/driver_X/records
+09/28/2021 04:05:10 PM DEBUG HttpUtils : [200000002] Response: body = {"tripId":"TRIP_B200","geoPointArray":[[34.05,-118.24],[34.06,-118.25]],"latitude":34.05,"fuel_level":80,"speed":65}
+09/28/2021 04:05:10 PM INFO [poll] : [200000002] POLL Response: statusCode = 200, message = OK
+
+09/28/2021 04:10:25 PM INFO [poll] : [300000003] POLL Request: from 172.16.0.5:9999, method = GET, path = /consumers/missing_group/instances/ghost_user/records
+09/28/2021 04:10:25 PM DEBUG HttpUtils : [300000003] Response: body = {"error_code":"404","message":"Consumer instance not found","requestId":"req-abc-123"}
+09/28/2021 04:10:25 PM INFO [poll] : [300000003] POLL Response: statusCode = 404, message = Not Found
+
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:05:10 PM INFO [poll] : [200000002] POLL Request: from 10.0.0.99:8080, method = GET, path = /consumers/tracking_app/instances/driver_X/records
+09/28/2021 04:05:10 PM DEBUG HttpUtils : [200000002] Response: body = {"tripId":"TRIP_B200","geoPointArray":[[34.05,-118.24],[34.06,-118.25]],"latitude":34.05,"fuel_level":80,"speed":65}
+09/28/2021 04:05:10 PM INFO [poll] : [200000002] POLL Response: statusCode = 200, message = OK
+
+09/28/2021 04:10:25 PM INFO [poll] : [300000003] POLL Request: from 172.16.0.5:9999, method = GET, path = /consumers/missing_group/instances/ghost_user/records
+09/28/2021 04:10:25 PM DEBUG HttpUtils : [300000003] Response: body = {"error_code":"404","message":"Consumer instance not found","requestId":"req-abc-123"}
+09/28/2021 04:10:25 PM INFO [poll] : [300000003] POLL Response: statusCode = 404, message = Not Found
+
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:05:10 PM INFO [poll] : [200000002] POLL Request: from 10.0.0.99:8080, method = GET, path = /consumers/tracking_app/instances/driver_X/records
+09/28/2021 04:05:10 PM DEBUG HttpUtils : [200000002] Response: body = {"tripId":"TRIP_B200","geoPointArray":[[34.05,-118.24],[34.06,-118.25]],"latitude":34.05,"fuel_level":80,"speed":65}
+09/28/2021 04:05:10 PM INFO [poll] : [200000002] POLL Response: statusCode = 200, message = OK
+
+09/28/2021 04:10:25 PM INFO [poll] : [300000003] POLL Request: from 172.16.0.5:9999, method = GET, path = /consumers/missing_group/instances/ghost_user/records
+09/28/2021 04:10:25 PM DEBUG HttpUtils : [300000003] Response: body = {"error_code":"404","message":"Consumer instance not found","requestId":"req-abc-123"}
+09/28/2021 04:10:25 PM INFO [poll] : [300000003] POLL Response: statusCode = 404, message = Not Found
+
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/big_batch/instances/server_1/records
+09/28/2021 04:15:45 PM DEBUG HttpUtils : [400000004] Response: body = {"batch_info":{"id":"BATCH_99","size":500},"records":[{"tripId":"T1","status":"END"},{"tripId":"T2","status":"START"}]}
+09/28/2021 04:15:45 PM INFO [poll] : [400000004] POLL Response: statusCode = 200, message = OK
+02/03/2026 05:30:10 PM INFO [poll] : [500000001] POLL Request: from 192.168.1.50:443, method = GET, path = /consumers/payment_service/instances/inst_01/records
+02/03/2026 05:30:10 PM DEBUG HttpUtils : [500000001] Response: body = {"batch_info":{"id":"BATCH_101","size":2},"records":[{"tripId":"TRIP_A1","amount":45.50,"status":"COMPLETED"},{"tripId":"TRIP_A2","amount":12.00,"status":"PENDING"}]}
+02/03/2026 05:30:10 PM INFO [poll] : [500000001] POLL Response: statusCode = 200, message = OK
+
+02/03/2026 05:30:15 PM INFO [poll] : [500000002] POLL Request: from 10.20.30.40:8080, method = GET, path = /consumers/fraud_check/instances/server_99/records
+02/03/2026 05:30:15 PM DEBUG HttpUtils : [500000002] Response: body = {"batch_info":{"id":"BATCH_102","size":1},"records":[{"tripId":"TRIP_B9","userId":"U_999","latitude":37.7749,"longitude":-122.4194,"geoPointArray":[37.77, -122.41],"status":"FLAGGED"}]}
+02/03/2026 05:30:15 PM INFO [poll] : [500000002] POLL Response: statusCode = 200, message = OK
+
+02/03/2026 05:30:20 PM INFO [poll] : [500000003] POLL Request: from 172.16.0.5:5000, method = GET, path = /consumers/analytics_pipe/instances/inst_05/records
+02/03/2026 05:30:20 PM DEBUG HttpUtils : [500000003] Response: body = {"error_code":404,"message":"Consumer instance not found"}
+02/03/2026 05:30:20 PM INFO [poll] : [500000003] POLL Response: statusCode = 404, message = Not Found
+02/03/2026 05:30:10 PM INFO [poll] : [500000001] POLL Request: from 192.168.1.50:443, method = GET, path = /consumers/payment_service/instances/inst_01/records
+02/03/2026 05:30:10 PM DEBUG HttpUtils : [500000001] Response: body = {"batch_info":{"id":"BATCH_101","size":2},"records":[{"tripId":"TRIP_A1","amount":45.50,"status":"COMPLETED"},{"tripId":"TRIP_A2","amount":12.00,"status":"PENDING"}]}
+02/03/2026 05:30:10 PM INFO [poll] : [500000001] POLL Response: statusCode = 200, message = OK
+
+02/03/2026 05:30:15 PM INFO [poll] : [500000002] POLL Request: from 10.20.30.40:8080, method = GET, path = /consumers/fraud_check/instances/server_99/records
+02/03/2026 05:30:15 PM DEBUG HttpUtils : [500000002] Response: body = {"batch_info":{"id":"BATCH_102","size":1},"records":[{"tripId":"TRIP_B9","userId":"U_999","latitude":37.7749,"longitude":-122.4194,"geoPointArray":[37.77, -122.41],"status":"FLAGGED"}]}
+02/03/2026 05:30:15 PM INFO [poll] : [500000002] POLL Response: statusCode = 200, message = OK
+
+02/03/2026 05:30:20 PM INFO [poll] : [500000003] POLL Request: from 172.16.0.5:5000, method = GET, path = /consumers/analytics_pipe/instances/inst_05/records
+02/03/2026 05:30:20 PM DEBUG HttpUtils : [500000003] Response: body = {"error_code":404,"message":"Consumer instance not found"}
+02/03/2026 05:30:20 PM INFO [poll] : [500000003] POLL Response: statusCode = 404, message = Not Found
+02/03/2026 05:30:10 PM INFO [poll] : [500000001] POLL Request: from 192.168.1.50:443, method = GET, path = /consumers/payment_service/instances/inst_01/records
+02/03/2026 05:30:10 PM DEBUG HttpUtils : [500000001] Response: body = {"batch_info":{"id":"BATCH_101","size":2},"records":[{"tripId":"TRIP_A1","amount":45.50,"status":"COMPLETED"},{"tripId":"TRIP_A2","amount":12.00,"status":"PENDING"}]}
+02/03/2026 05:30:10 PM INFO [poll] : [500000001] POLL Response: statusCode = 200, message = OK
+
+02/03/2026 05:30:15 PM INFO [poll] : [500000002] POLL Request: from 10.20.30.40:8080, method = GET, path = /consumers/fraud_check/instances/server_99/records
+02/03/2026 05:30:15 PM DEBUG HttpUtils : [500000002] Response: body = {"batch_info":{"id":"BATCH_102","size":1},"records":[{"tripId":"TRIP_B9","userId":"U_999","latitude":37.7749,"longitude":-122.4194,"geoPointArray":[37.77, -122.41],"status":"FLAGGED"}]}
+02/03/2026 05:30:15 PM INFO [poll] : [500000002] POLL Response: statusCode = 200, message = OK
+
+02/03/2026 05:30:20 PM INFO [poll] : [500000003] POLL Request: from 172.16.0.5:5000, method = GET, path = /consumers/analytics_pipe/instances/inst_05/records
+02/03/2026 05:30:20 PM DEBUG HttpUtils : [500000003] Response: body = {"error_code":404,"message":"Consumer instance not found"}
+02/03/2026 05:30:20 PM INFO [poll] : [500000003] POLL Response: statusCode = 404, message = Not Found
+02/03/2026 05:30:10 PM INFO [poll] : [500000001] POLL Request: from 192.168.1.50:443, method = GET, path = /consumers/payment_service/instances/inst_01/records
+02/03/2026 05:30:10 PM DEBUG HttpUtils : [500000001] Response: body = {"batch_info":{"id":"BATCH_101","size":2},"records":[{"tripId":"TRIP_A1","amount":45.50,"status":"COMPLETED"},{"tripId":"TRIP_A2","amount":12.00,"status":"PENDING"}]}
+02/03/2026 05:30:10 PM INFO [poll] : [500000001] POLL Response: statusCode = 200, message = OK
+
+02/03/2026 05:30:15 PM INFO [poll] : [500000002] POLL Request: from 10.20.30.40:8080, method = GET, path = /consumers/fraud_check/instances/server_99/records
+02/03/2026 05:30:15 PM DEBUG HttpUtils : [500000002] Response: body = {"batch_info":{"id":"BATCH_102","size":1},"records":[{"tripId":"TRIP_B9","userId":"U_999","latitude":37.7749,"longitude":-122.4194,"geoPointArray":[37.77, -122.41],"status":"FLAGGED"}]}
+02/03/2026 05:30:15 PM INFO [poll] : [500000002] POLL Response: statusCode = 200, message = OK
+
+02/03/2026 05:30:20 PM INFO [poll] : [500000003] POLL Request: from 172.16.0.5:5000, method = GET, path = /consumers/analytics_pipe/instances/inst_05/records
+02/03/2026 05:30:20 PM DEBUG HttpUtils : [500000003] Response: body = {"error_code":404,"message":"Consumer instance not found"}
+02/03/2026 05:30:20 PM INFO [poll] : [500000003] POLL Response: statusCode = 404, message = Not Found
+02/03/2026 05:30:10 PM INFO [poll] : [500000001] POLL Request: from 192.168.1.50:443, method = GET, path = /consumers/payment_service/instances/inst_01/records
+02/03/2026 05:30:10 PM DEBUG HttpUtils : [500000001] Response: body = {"batch_info":{"id":"BATCH_101","size":2},"records":[{"tripId":"TRIP_A1","amount":45.50,"status":"COMPLETED"},{"tripId":"TRIP_A2","amount":12.00,"status":"PENDING"}]}
+02/03/2026 05:30:10 PM INFO [poll] : [500000001] POLL Response: statusCode = 200, message = OK
+
+02/03/2026 05:30:15 PM INFO [poll] : [500000002] POLL Request: from 10.20.30.40:8080, method = GET, path = /consumers/fraud_check/instances/server_99/records
+02/03/2026 05:30:15 PM DEBUG HttpUtils : [500000002] Response: body = {"batch_info":{"id":"BATCH_102","size":1},"records":[{"tripId":"TRIP_B9","userId":"U_999","latitude":37.7749,"longitude":-122.4194,"geoPointArray":[37.77, -122.41],"status":"FLAGGED"}]}
+02/03/2026 05:30:15 PM INFO [poll] : [500000002] POLL Response: statusCode = 200, message = OK
+
+02/03/2026 05:30:20 PM INFO [poll] : [500000003] POLL Request: from 172.16.0.5:5000, method = GET, path = /consumers/analytics_pipe/instances/inst_05/records
+02/03/2026 05:30:20 PM DEBUG HttpUtils : [500000003] Response: body = {"error_code":404,"message":"Consumer instance not found"}
+02/03/2026 05:30:20 PM INFO [poll] : [500000003] POLL Response: statusCode = 404, message = Not Found
+02/03/2026 05:30:10 PM INFO [poll] : [500000001] POLL Request: from 192.168.1.50:443, method = GET, path = /consumers/payment_service/instances/inst_01/records
+02/03/2026 05:30:10 PM DEBUG HttpUtils : [500000001] Response: body = {"batch_info":{"id":"BATCH_101","size":2},"records":[{"tripId":"TRIP_A1","amount":45.50,"status":"COMPLETED"},{"tripId":"TRIP_A2","amount":12.00,"status":"PENDING"}]}
+02/03/2026 05:30:10 PM INFO [poll] : [500000001] POLL Response: statusCode = 200, message = OK
+
+02/03/2026 05:30:15 PM INFO [poll] : [500000002] POLL Request: from 10.20.30.40:8080, method = GET, path = /consumers/fraud_check/instances/server_99/records
+02/03/2026 05:30:15 PM DEBUG HttpUtils : [500000002] Response: body = {"batch_info":{"id":"BATCH_102","size":1},"records":[{"tripId":"TRIP_B9","userId":"U_999","latitude":37.7749,"longitude":-122.4194,"geoPointArray":[37.77, -122.41],"status":"FLAGGED"}]}
+02/03/2026 05:30:15 PM INFO [poll] : [500000002] POLL Response: statusCode = 200, message = OK
+
+02/03/2026 05:30:20 PM INFO [poll] : [500000003] POLL Request: from 172.16.0.5:5000, method = GET, path = /consumers/analytics_pipe/instances/inst_05/records
+02/03/2026 05:30:20 PM DEBUG HttpUtils : [500000003] Response: body = {"error_code":404,"message":"Consumer instance not found"}
+02/03/2026 05:30:20 PM INFO [poll] : [500000003] POLL Response: statusCode = 404, message = Not Found
+02/03/2026 05:30:10 PM INFO [poll] : [500000001] POLL Request: from 192.168.1.50:443, method = GET, path = /consumers/payment_service/instances/inst_01/records
+02/03/2026 05:30:10 PM DEBUG HttpUtils : [500000001] Response: body = {"batch_info":{"id":"BATCH_101","size":2},"records":[{"tripId":"TRIP_A1","amount":45.50,"status":"COMPLETED"},{"tripId":"TRIP_A2","amount":12.00,"status":"PENDING"}]}
+02/03/2026 05:30:10 PM INFO [poll] : [500000001] POLL Response: statusCode = 200, message = OK
+
+02/03/2026 05:30:15 PM INFO [poll] : [500000002] POLL Request: from 10.20.30.40:8080, method = GET, path = /consumers/fraud_check/instances/server_99/records
+02/03/2026 05:30:15 PM DEBUG HttpUtils : [500000002] Response: body = {"batch_info":{"id":"BATCH_102","size":1},"records":[{"tripId":"TRIP_B9","userId":"U_999","latitude":37.7749,"longitude":-122.4194,"geoPointArray":[37.77, -122.41],"status":"FLAGGED"}]}
+02/03/2026 05:30:15 PM INFO [poll] : [500000002] POLL Response: statusCode = 200, message = OK
+
+02/03/2026 05:30:20 PM INFO [poll] : [500000003] POLL Request: from 172.16.0.5:5000, method = GET, path = /consumers/analytics_pipe/instances/inst_05/records
+02/03/2026 05:30:20 PM DEBUG HttpUtils : [500000003] Response: body = {"error_code":404,"message":"Consumer instance not found"}
+02/03/2026 05:30:20 PM INFO [poll] : [500000003] POLL Response: statusCode = 404, message = Not Found 
+02/03/2026 05:30:10 PM INFO [poll] : [500000001] POLL Request: from 192.168.1.50:443, method = GET, path = /consumers/payment_service/instances/inst_01/records
+02/03/2026 05:30:10 PM DEBUG HttpUtils : [500000001] Response: body = {"batch_info":{"id":"BATCH_101","size":2},"records":[{"tripId":"TRIP_A1","amount":45.5,"status":"COMPLETED"},{"tripId":"TRIP_A2","amount":12.0,"status":"PENDING"}]}
+02/03/2026 05:30:10 PM INFO [poll] : [500000001] POLL Response: statusCode = 200
+
+02/03/2026 05:30:15 PM INFO [poll] : [500000002] POLL Request: from 10.20.30.40:8080, method = GET, path = /consumers/fraud_check/instances/server_99/records
+02/03/2026 05:30:15 PM DEBUG HttpUtils : [500000002] Response: body = {"batch_info":{"id":"BATCH_102","size":1},"records":[{"tripId":"TRIP_B9","userId":"U_999","latitude":37.7749,"longitude":-122.4194,"geoPointArray":[37.77,-122.41],"status":"FLAGGED"}]}
+02/03/2026 05:30:15 PM INFO [poll] : [500000002] POLL Response: statusCode = 200
+
+02/03/2026 05:30:20 PM INFO [poll] : [500000003] POLL Request: from 172.16.0.5:5000, method = GET, path = /consumers/analytics_pipe/instances/inst_05/records
+02/03/2026 05:30:20 PM INFO [poll] : [500000003] POLL Response: statusCode = 404
+02/03/2026 05:30:10 PM INFO [poll] : [500000001] POLL Request: from 192.168.1.50:443, method = GET, path = /consumers/payment_service/instances/inst_01/records
+02/03/2026 05:30:10 PM DEBUG HttpUtils : [500000001] Response: body = {"batch_info":{"id":"BATCH_101","size":2},"records":[{"tripId":"TRIP_A1","amount":45.5,"status":"COMPLETED"},{"tripId":"TRIP_A2","amount":12.0,"status":"PENDING"}]}
+02/03/2026 05:30:10 PM INFO [poll] : [500000001] POLL Response: statusCode = 200
+
+02/03/2026 05:30:15 PM INFO [poll] : [500000002] POLL Request: from 10.20.30.40:8080, method = GET, path = /consumers/fraud_check/instances/server_99/records
+02/03/2026 05:30:15 PM DEBUG HttpUtils : [500000002] Response: body = {"batch_info":{"id":"BATCH_102","size":1},"records":[{"tripId":"TRIP_B9","userId":"U_999","latitude":37.7749,"longitude":-122.4194,"geoPointArray":[37.77,-122.41],"status":"FLAGGED"}]}
+02/03/2026 05:30:15 PM INFO [poll] : [500000002] POLL Response: statusCode = 200
+
+02/03/2026 05:30:20 PM INFO [poll] : [500000003] POLL Request: from 172.16.0.5:5000, method = GET, path = /consumers/analytics_pipe/instances/inst_05/records
+02/03/2026 05:30:20 PM INFO [poll] : [500000003] POLL Response: statusCode = 404
+02/03/2026 05:30:10 PM INFO [poll] : [500000001] POLL Request: from 192.168.1.50:443, method = GET, path = /consumers/payment_service/instances/inst_01/records
+02/03/2026 05:30:10 PM DEBUG HttpUtils : [500000001] Response: body = {"batch_info":{"id":"BATCH_101","size":2},"records":[{"tripId":"TRIP_A1","amount":45.5,"status":"COMPLETED"},{"tripId":"TRIP_A2","amount":12.0,"status":"PENDING"}]}
+02/03/2026 05:30:10 PM INFO [poll] : [500000001] POLL Response: statusCode = 200
+
+02/03/2026 05:30:15 PM INFO [poll] : [500000002] POLL Request: from 10.20.30.40:8080, method = GET, path = /consumers/fraud_check/instances/server_99/records
+02/03/2026 05:30:15 PM DEBUG HttpUtils : [500000002] Response: body = {"batch_info":{"id":"BATCH_102","size":1},"records":[{"tripId":"TRIP_B9","userId":"U_999","latitude":37.7749,"longitude":-122.4194,"geoPointArray":[37.77,-122.41],"status":"FLAGGED"}]}
+02/03/2026 05:30:15 PM INFO [poll] : [500000002] POLL Response: statusCode = 200
+
+02/03/2026 05:30:20 PM INFO [poll] : [500000003] POLL Request: from 172.16.0.5:5000, method = GET, path = /consumers/analytics_pipe/instances/inst_05/records
+02/03/2026 05:30:20 PM INFO [poll] : [500000003] POLL Response: statusCode = 404
+02/03/2026 05:30:10 PM INFO [poll] : [500000001] POLL Request: from 192.168.1.50:443, method = GET, path = /consumers/payment_service/instances/inst_01/records
+02/03/2026 05:30:10 PM DEBUG HttpUtils : [500000001] Response: body = {"batch_info":{"id":"BATCH_101","size":2},"records":[{"tripId":"TRIP_A1","amount":45.5,"status":"COMPLETED"},{"tripId":"TRIP_A2","amount":12.0,"status":"PENDING"}]}
+02/03/2026 05:30:10 PM INFO [poll] : [500000001] POLL Response: statusCode = 200
+
+02/03/2026 05:30:15 PM INFO [poll] : [500000002] POLL Request: from 10.20.30.40:8080, method = GET, path = /consumers/fraud_check/instances/server_99/records
+02/03/2026 05:30:15 PM DEBUG HttpUtils : [500000002] Response: body = {"batch_info":{"id":"BATCH_102","size":1},"records":[{"tripId":"TRIP_B9","userId":"U_999","latitude":37.7749,"longitude":-122.4194,"geoPointArray":[37.77,-122.41],"status":"FLAGGED"}]}
+02/03/2026 05:30:15 PM INFO [poll] : [500000002] POLL Response: statusCode = 200
+
+02/03/2026 05:30:20 PM INFO [poll] : [500000003] POLL Request: from 172.16.0.5:5000, method = GET, path = /consumers/analytics_pipe/instances/inst_05/records
+02/03/2026 05:30:20 PM INFO [poll] : [500000003] POLL Response: statusCode = 404
+02/03/2026 05:30:10 PM INFO [poll] : [500000001] POLL Request: from 192.168.1.50:443, method = GET, path = /consumers/payment_service/instances/inst_01/records
+02/03/2026 05:30:10 PM DEBUG HttpUtils : [500000001] Response: body = {"batch_info":{"id":"BATCH_101","size":2},"records":[{"tripId":"TRIP_A1","amount":45.5,"status":"COMPLETED"},{"tripId":"TRIP_A2","amount":12.0,"status":"PENDING"}]}
+02/03/2026 05:30:10 PM INFO [poll] : [500000001] POLL Response: statusCode = 200
+
+02/03/2026 05:30:15 PM INFO [poll] : [500000002] POLL Request: from 10.20.30.40:8080, method = GET, path = /consumers/fraud_check/instances/server_99/records
+02/03/2026 05:30:15 PM DEBUG HttpUtils : [500000002] Response: body = {"batch_info":{"id":"BATCH_102","size":1},"records":[{"tripId":"TRIP_B9","userId":"U_999","latitude":37.7749,"longitude":-122.4194,"geoPointArray":[37.77,-122.41],"status":"FLAGGED"}]}
+02/03/2026 05:30:15 PM INFO [poll] : [500000002] POLL Response: statusCode = 200
+
+02/03/2026 05:30:20 PM INFO [poll] : [500000003] POLL Request: from 172.16.0.5:5000, method = GET, path = /consumers/analytics_pipe/instances/inst_05/records
+02/03/2026 05:30:20 PM INFO [poll] : [500000003] POLL Response: statusCode = 404
+02/03/2026 05:30:10 PM INFO [poll] : [500000001] POLL Request: from 192.168.1.50:443, method = GET, path = /consumers/payment_service/instances/inst_01/records
+02/03/2026 05:30:10 PM DEBUG HttpUtils : [500000001] Response: body = {"batch_info":{"id":"BATCH_101","size":2},"records":[{"tripId":"TRIP_A1","amount":45.5,"status":"COMPLETED"},{"tripId":"TRIP_A2","amount":12.0,"status":"PENDING"}]}
+02/03/2026 05:30:10 PM INFO [poll] : [500000001] POLL Response: statusCode = 200
+
+02/03/2026 05:30:15 PM INFO [poll] : [500000002] POLL Request: from 10.20.30.40:8080, method = GET, path = /consumers/fraud_check/instances/server_99/records
+02/03/2026 05:30:15 PM DEBUG HttpUtils : [500000002] Response: body = {"batch_info":{"id":"BATCH_102","size":1},"records":[{"tripId":"TRIP_B9","userId":"U_999","latitude":37.7749,"longitude":-122.4194,"geoPointArray":[37.77,-122.41],"status":"FLAGGED"}]}
+02/03/2026 05:30:15 PM INFO [poll] : [500000002] POLL Response: statusCode = 200
+
+02/03/2026 05:30:20 PM INFO [poll] : [500000003] POLL Request: from 172.16.0.5:5000, method = GET, path = /consumers/analytics_pipe/instances/inst_05/records
+02/03/2026 05:30:20 PM INFO [poll] : [500000003] POLL Response: statusCode = 404
+02/03/2026 05:30:10 PM INFO [poll] : [500000001] POLL Request: from 192.168.1.50:443, method = GET, path = /consumers/payment_service/instances/inst_01/records
+02/03/2026 05:30:10 PM DEBUG HttpUtils : [500000001] Response: body = {"batch_info":{"id":"BATCH_101","size":2},"records":[{"tripId":"TRIP_A1","amount":45.5,"status":"COMPLETED"},{"tripId":"TRIP_A2","amount":12.0,"status":"PENDING"}]}
+02/03/2026 05:30:10 PM INFO [poll] : [500000001] POLL Response: statusCode = 200
+
+02/03/2026 05:30:15 PM INFO [poll] : [500000002] POLL Request: from 10.20.30.40:8080, method = GET, path = /consumers/fraud_check/instances/server_99/records
+02/03/2026 05:30:15 PM DEBUG HttpUtils : [500000002] Response: body = {"batch_info":{"id":"BATCH_102","size":1},"records":[{"tripId":"TRIP_B9","userId":"U_999","latitude":37.7749,"longitude":-122.4194,"geoPointArray":[37.77,-122.41],"status":"FLAGGED"}]}
+02/03/2026 05:30:15 PM INFO [poll] : [500000002] POLL Response: statusCode = 200
+
+02/03/2026 05:30:20 PM INFO [poll] : [500000003] POLL Request: from 172.16.0.5:5000, method = GET, path = /consumers/analytics_pipe/instances/inst_05/records
+02/03/2026 05:30:20 PM INFO [poll] : [500000003] POLL Response: statusCode = 404
+02/04/2026 10:00:01 AM INFO [poll] : [600000001] POLL Request: from 192.168.1.100:443, method = GET, path = /consumers/invoice_service/instances/inst_01/records
+02/04/2026 10:00:01 AM DEBUG HttpUtils : [600000001] Response: body = {"batch_info":{"id":"BATCH_2026","size":2},"records":[{"tripId":"TRIP_NEW_1","amount":50.00,"status":"PAID"},{"tripId":"TRIP_NEW_2","amount":100.00,"status":"PENDING"}]}
+02/04/2026 10:00:01 AM INFO [poll] : [600000001] POLL Response: statusCode = 200, message = OK
+
+02/04/2026 10:00:05 AM INFO [poll] : [600000002] POLL Request: from 10.50.50.50:8080, method = GET, path = /consumers/risk_assessment/instances/server_05/records
+02/04/2026 10:00:05 AM DEBUG HttpUtils : [600000002] Response: body = {"batch_info":{"id":"BATCH_PII_TEST","size":1},"records":[{"tripId":"TRIP_RISKY","userId":"U_555","latitude":40.7128,"longitude":-74.0060,"geoPointArray":[40.71, -74.00],"status":"REVIEW"}]}
+02/04/2026 10:00:05 AM INFO [poll] : [600000002] POLL Response: statusCode = 200, message = OK
+02/04/2026 10:00:01 AM INFO [poll] : [600000001] POLL Request: from 192.168.1.100:443, method = GET, path = /consumers/invoice_service/instances/inst_01/records
+02/04/2026 10:00:01 AM DEBUG HttpUtils : [600000001] Response: body = {"batch_info":{"id":"BATCH_2026","size":2},"records":[{"tripId":"TRIP_NEW_1","amount":50.00,"status":"PAID"},{"tripId":"TRIP_NEW_2","amount":100.00,"status":"PENDING"}]}
+02/04/2026 10:00:01 AM INFO [poll] : [600000001] POLL Response: statusCode = 200, message = OK
+
+02/04/2026 10:00:05 AM INFO [poll] : [600000002] POLL Request: from 10.50.50.50:8080, method = GET, path = /consumers/risk_assessment/instances/server_05/records
+02/04/2026 10:00:05 AM DEBUG HttpUtils : [600000002] Response: body = {"batch_info":{"id":"BATCH_PII_TEST","size":1},"records":[{"tripId":"TRIP_RISKY","userId":"U_555","latitude":40.7128,"longitude":-74.0060,"geoPointArray":[40.71, -74.00],"status":"REVIEW"}]}
+02/04/2026 10:00:05 AM INFO [poll] : [600000002] POLL Response: statusCode = 200, message = OK
+02/04/2026 10:00:10 INFO [600000003] POLL Request: from 192.168.1.200:443, method = GET, path = /consumers/test_group/instances/inst_99/records
+02/04/2026 10:00:11 INFO [600000003] Response body = {"batch_info":{"id":"TEST","size":1},"records":[{"tripId":"TRIP_123","latitude":12.9716,"longitude":77.5946,"geoPointArray":[12.9716,77.5946],"status":"ACTIVE"}]}
+02/04/2026 10:00:11 INFO [600000003] POLL Response statusCode = 200
+02/04/2026 10:05:01 INFO [600000004] POLL Request: from 192.168.1.105:8443, method = GET, path = /consumers/payment_processor/instances/inst_payment_01/records
+02/04/2026 10:05:02 INFO [600000004] Response body = {"batch_info":{"id":"BATCH_PAY_001","size":3},"records":[{"tripId":"TRIP_PAY_001","amount":250.50,"status":"COMPLETED","latitude":12.9352,"longitude":77.6245,"geoPointArray":[12.9352,77.6245]},{"tripId":"TRIP_PAY_002","amount":180.00,"status":"PENDING","latitude":13.0827,"longitude":80.2707,"geoPointArray":[13.0827,80.2707]},{"tripId":"TRIP_PAY_003","amount":95.75,"status":"FAILED","latitude":19.0760,"longitude":72.8777,"geoPointArray":[19.0760,72.8777]}]}
+02/04/2026 10:05:02 INFO [600000004] POLL Response statusCode = 200
+
+02/04/2026 10:05:15 INFO [600000005] POLL Request: from 10.20.30.40:9090, method = GET, path = /consumers/fraud_detection/instances/fraud_server_02/records
+02/04/2026 10:05:16 INFO [600000005] Response body = {"batch_info":{"id":"FRAUD_BATCH_X1","size":2},"records":[{"tripId":"TRIP_SUSPICIOUS_01","userId":"USR_9876","riskScore":0.89,"latitude":28.7041,"longitude":77.1025,"geoPointArray":[28.7041,77.1025],"flagged":true},{"tripId":"TRIP_SUSPICIOUS_02","userId":"USR_5432","riskScore":0.45,"latitude":12.2958,"longitude":76.6394,"geoPointArray":[12.2958,76.6394],"flagged":false}]}
+02/04/2026 10:05:16 INFO [600000005] POLL Response statusCode = 200
+
+02/04/2026 10:05:30 INFO [600000006] POLL Request: from 172.16.5.100:443, method = GET, path = /consumers/analytics_team/instances/analytics_01/records
+02/04/2026 10:05:31 INFO [600000006] Response body = {"batch_info":{"id":"ANALYTICS_2026_Q1","size":1},"records":[{"tripId":"TRIP_ANALYTICS_999","distance":45.2,"duration":3600,"latitude":18.5204,"longitude":73.8567,"geoPointArray":[18.5204,73.8567],"fare":500.00}]}
+02/04/2026 10:05:31 INFO [600000006] POLL Response statusCode = 200
+
+02/04/2026 10:06:00 INFO [600000007] POLL Request: from 192.168.50.25:8080, method = GET, path = /consumers/driver_service/instances/driver_inst_05/records
+02/04/2026 10:06:01 INFO [600000007] Response body = {"batch_info":{"id":"DRIVER_BATCH_007","size":4},"records":[{"tripId":"TRIP_DRV_001","driverId":"DRV_123","latitude":22.5726,"longitude":88.3639,"geoPointArray":[22.5726,88.3639],"status":"ACTIVE"},{"tripId":"TRIP_DRV_002","driverId":"DRV_456","latitude":23.0225,"longitude":72.5714,"geoPointArray":[23.0225,72.5714],"status":"OFFLINE"},{"tripId":"TRIP_DRV_003","driverId":"DRV_789","latitude":26.9124,"longitude":75.7873,"geoPointArray":[26.9124,75.7873],"status":"ACTIVE"},{"tripId":"TRIP_DRV_004","driverId":"DRV_321","latitude":17.3850,"longitude":78.4867,"geoPointArray":[17.3850,78.4867],"status":"BUSY"}]}
+02/04/2026 10:06:01 INFO [600000007] POLL Response statusCode = 200
+
+02/04/2026 10:06:45 INFO [600000008] POLL Request: from 10.100.200.50:5000, method = GET, path = /consumers/notification_service/instances/notif_server_01/records
+02/04/2026 10:06:46 INFO [600000008] Response body = {"batch_info":{"id":"NOTIF_BATCH_88","size":1},"records":[{"tripId":"TRIP_NOTIF_555","message":"Trip completed successfully","latitude":11.0168,"longitude":76.9558,"geoPointArray":[11.0168,76.9558],"sentAt":"2026-02-04T10:06:45Z"}]}
+02/04/2026 10:06:46 INFO [600000008] POLL Response statusCode = 200
+
+02/04/2026 10:07:10 INFO [600000009] POLL Request: from 192.168.100.75:443, method = GET, path = /consumers/customer_support/instances/support_03/records
+02/04/2026 10:07:11 INFO [600000009] Response body = {"batch_info":{"id":"SUPPORT_TICKETS","size":2},"records":[{"tripId":"TRIP_ISSUE_101","customerId":"CUST_7890","issueType":"PAYMENT","latitude":15.3173,"longitude":75.7139,"geoPointArray":[15.3173,75.7139],"priority":"HIGH"},{"tripId":"TRIP_ISSUE_102","customerId":"CUST_4561","issueType":"ROUTE","latitude":21.1458,"longitude":79.0882,"geoPointArray":[21.1458,79.0882],"priority":"MEDIUM"}]}
+02/04/2026 10:07:11 INFO [600000009] POLL Response statusCode = 200
+
+02/04/2026 10:07:55 INFO [600000010] POLL Request: from 172.31.10.20:9443, method = GET, path = /consumers/reporting_engine/instances/report_gen_01/records
+02/04/2026 10:07:56 INFO [600000010] Response body = {"batch_info":{"id":"REPORT_DAILY_001","size":5},"records":[{"tripId":"TRIP_RPT_A1","revenue":1250.00,"latitude":25.5941,"longitude":85.1376,"geoPointArray":[25.5941,85.1376]},{"tripId":"TRIP_RPT_A2","revenue":890.50,"latitude":30.7333,"longitude":76.7794,"geoPointArray":[30.7333,76.7794]},{"tripId":"TRIP_RPT_A3","revenue":2100.00,"latitude":8.5241,"longitude":76.9366,"geoPointArray":[8.5241,76.9366]},{"tripId":"TRIP_RPT_A4","revenue":450.25,"latitude":23.8103,"longitude":91.4125,"geoPointArray":[23.8103,91.4125]},{"tripId":"TRIP_RPT_A5","revenue":3200.00,"latitude":10.8505,"longitude":76.2711,"geoPointArray":[10.8505,76.2711]}]}
+02/04/2026 10:07:56 INFO [600000010] POLL Response statusCode = 200
+
+02/04/2026 10:08:30 INFO [600000011] POLL Request: from 10.50.75.150:8888, method = GET, path = /consumers/route_optimizer/instances/optimizer_v2/records
+02/04/2026 10:08:31 INFO [600000011] Response body = {"records":[{"tripId":"TRIP_OPT_X1","estimatedTime":1800,"latitude":13.3525,"longitude":74.7925,"geoPointArray":[13.3525,74.7925],"optimized":true},{"tripId":"TRIP_OPT_X2","estimatedTime":2400,"latitude":16.7050,"longitude":74.2433,"geoPointArray":[16.7050,74.2433],"optimized":false}]}
+02/04/2026 10:08:31 INFO [600000011] POLL Response statusCode = 200
+
+02/04/2026 10:09:00 INFO [600000012] POLL Request: from 192.168.1.88:7777, method = GET, path = /consumers/empty_test/instances/test_empty/records
+02/04/2026 10:09:01 INFO [600000012] Response body = {"batch_info":{"id":"EMPTY_BATCH","size":0},"records":[]}
+02/04/2026 10:09:01 INFO [600000012] POLL Response statusCode = 200
+
+02/04/2026 10:09:30 ERROR [600000013] POLL Request: from 172.18.0.99:443, method = GET, path = /consumers/error_test/instances/err_inst/records
+02/04/2026 10:09:31 ERROR [600000013] Response body = {"error":"Internal Server Error","message":"Database connection failed"}
+02/04/2026 10:09:31 ERROR [600000013] POLL Response statusCode = 500
+02/04/2026 10:15:00 INFO [600000014] POLL Request: from 192.168.2.50:8080, method = GET, path = /consumers/geo_tracking/instances/geo_inst_01/records
+02/04/2026 10:15:01 INFO [600000014] Response body = {"batch_info":{"id":"GEO_TRACK_99","size":2},"records":[{"tripId":"TRIP_GEO_A","vehicleId":"VEH_001","latitude":12.9716,"longitude":77.5946,"geoPointArray":[12.9716,77.5946],"speed":45.5},{"tripId":"TRIP_GEO_B","vehicleId":"VEH_002","latitude":13.0827,"longitude":80.2707,"geoPointArray":[13.0827,80.2707],"speed":60.2}]}
+02/04/2026 10:15:01 INFO [600000014] POLL Response statusCode = 200
+
+02/04/2026 10:16:30 INFO [600000015] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/billing_service/instances/bill_server/records
+02/04/2026 10:16:31 INFO [600000015] Response body = {"batch_info":{"id":"BILL_2026_02","size":1},"records":[{"tripId":"TRIP_BILL_555","totalAmount":1250.75,"taxAmount":125.08,"latitude":19.0760,"longitude":72.8777,"geoPointArray":[19.0760,72.8777],"paymentMethod":"CARD"}]}
+02/04/2026 10:16:31 INFO [600000015] POLL Response statusCode = 200
+
+02/04/2026 10:17:45 INFO [600000016] POLL Request: from 172.20.1.100:9000, method = GET, path = /consumers/surge_pricing/instances/surge_v3/records
+02/04/2026 10:17:46 INFO [600000016] Response body = {"records":[{"tripId":"TRIP_SURGE_X","surgeMultiplier":2.5,"latitude":28.7041,"longitude":77.1025,"geoPointArray":[28.7041,77.1025],"zone":"AIRPORT"},{"tripId":"TRIP_SURGE_Y","surgeMultiplier":1.8,"latitude":12.2958,"longitude":76.6394,"geoPointArray":[12.2958,76.6394],"zone":"DOWNTOWN"}]}
+02/04/2026 10:17:46 INFO [600000016] POLL Response statusCode = 200
+
+02/04/2026 10:18:20 WARN [600000017] POLL Request: from 192.168.99.99:5555, method = GET, path = /consumers/maintenance_alerts/instances/maint_01/records
+02/04/2026 10:18:21 WARN [600000017] Response body = {"batch_info":{"id":"MAINT_WARN","size":3},"records":[{"tripId":"TRIP_M1","alert":"Low fuel","latitude":22.5726,"longitude":88.3639,"geoPointArray":[22.5726,88.3639]},{"tripId":"TRIP_M2","alert":"Tire pressure","latitude":23.0225,"longitude":72.5714,"geoPointArray":[23.0225,72.5714]},{"tripId":"TRIP_M3","alert":"Engine check","latitude":26.9124,"longitude":75.7873,"geoPointArray":[26.9124,75.7873]}]}
+02/04/2026 10:18:21 WARN [600000017] POLL Response statusCode = 200
+
+02/04/2026 10:19:00 INFO [600000018] POLL Request: from 10.50.50.50:7070, method = GET, path = /consumers/ratings_service/instances/rating_inst/records
+02/04/2026 10:19:01 INFO [600000018] Response body = {"batch_info":{"id":"RATINGS_BATCH","size":1},"records":[{"tripId":"TRIP_RATE_101","driverRating":4.8,"customerRating":4.5,"latitude":11.0168,"longitude":76.9558,"geoPointArray":[11.0168,76.9558],"feedback":"Great service!"}]}
+02/04/2026 10:19:01 INFO [600000018] POLL Response statusCode = 200
+02/04/2026 10:09:30 ERROR [600000013] POLL Request: from 172.18.0.99:443, method = GET, path = /consumers/error_test/instances/err_inst/records
+02/04/2026 10:09:31 ERROR [600000013] Response body = {"error":"Internal Server Error","message":"Database connection failed"}
+02/04/2026 10:09:31 ERROR [600000013] POLL Response statusCode = 500
+02/04/2026 10:15:00 INFO [600000014] POLL Request: from 192.168.2.50:8080, method = GET, path = /consumers/geo_tracking/instances/geo_inst_01/records
+02/04/2026 10:15:01 INFO [600000014] Response body = {"batch_info":{"id":"GEO_TRACK_99","size":2},"records":[{"tripId":"TRIP_GEO_A","vehicleId":"VEH_001","latitude":12.9716,"longitude":77.5946,"geoPointArray":[12.9716,77.5946],"speed":45.5},{"tripId":"TRIP_GEO_B","vehicleId":"VEH_002","latitude":13.0827,"longitude":80.2707,"geoPointArray":[13.0827,80.2707],"speed":60.2}]}
+02/04/2026 10:15:01 INFO [600000014] POLL Response statusCode = 200
+
+02/04/2026 10:16:30 INFO [600000015] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/billing_service/instances/bill_server/records
+02/04/2026 10:16:31 INFO [600000015] Response body = {"batch_info":{"id":"BILL_2026_02","size":1},"records":[{"tripId":"TRIP_BILL_555","totalAmount":1250.75,"taxAmount":125.08,"latitude":19.0760,"longitude":72.8777,"geoPointArray":[19.0760,72.8777],"paymentMethod":"CARD"}]}
+02/04/2026 10:16:31 INFO [600000015] POLL Response statusCode = 200
+
+02/04/2026 10:17:45 INFO [600000016] POLL Request: from 172.20.1.100:9000, method = GET, path = /consumers/surge_pricing/instances/surge_v3/records
+02/04/2026 10:17:46 INFO [600000016] Response body = {"records":[{"tripId":"TRIP_SURGE_X","surgeMultiplier":2.5,"latitude":28.7041,"longitude":77.1025,"geoPointArray":[28.7041,77.1025],"zone":"AIRPORT"},{"tripId":"TRIP_SURGE_Y","surgeMultiplier":1.8,"latitude":12.2958,"longitude":76.6394,"geoPointArray":[12.2958,76.6394],"zone":"DOWNTOWN"}]}
+02/04/2026 10:17:46 INFO [600000016] POLL Response statusCode = 200
+
+02/04/2026 10:18:20 WARN [600000017] POLL Request: from 192.168.99.99:5555, method = GET, path = /consumers/maintenance_alerts/instances/maint_01/records
+02/04/2026 10:18:21 WARN [600000017] Response body = {"batch_info":{"id":"MAINT_WARN","size":3},"records":[{"tripId":"TRIP_M1","alert":"Low fuel","latitude":22.5726,"longitude":88.3639,"geoPointArray":[22.5726,88.3639]},{"tripId":"TRIP_M2","alert":"Tire pressure","latitude":23.0225,"longitude":72.5714,"geoPointArray":[23.0225,72.5714]},{"tripId":"TRIP_M3","alert":"Engine check","latitude":26.9124,"longitude":75.7873,"geoPointArray":[26.9124,75.7873]}]}
+02/04/2026 10:18:21 WARN [600000017] POLL Response statusCode = 200
+
+02/04/2026 10:19:00 INFO [600000018] POLL Request: from 10.50.50.50:7070, method = GET, path = /consumers/ratings_service/instances/rating_inst/records
+02/04/2026 10:19:01 INFO [600000018] Response body = {"batch_info":{"id":"RATINGS_BATCH","size":1},"records":[{"tripId":"TRIP_RATE_101","driverRating":4.8,"customerRating":4.5,"latitude":11.0168,"longitude":76.9558,"geoPointArray":[11.0168,76.9558],"feedback":"Great service!"}]}
+02/04/2026 10:19:01 INFO [600000018] POLL Response statusCode = 200
+02/04/2026 10:00:10 INFO [600000003] POLL Request: from 192.168.1.200:443, method = GET, path = /consumers/test_group/instances/inst_99/records
+02/04/2026 10:00:11 INFO [600000003] Response body = {"batch_info":{"id":"TEST","size":1},"records":[{"tripId":"TRIP_123","latitude":12.9716,"longitude":77.5946,"geoPointArray":[12.9716,77.5946],"status":"ACTIVE"}]}
+02/04/2026 10:00:11 INFO [600000003] POLL Response statusCode = 200
+02/04/2026 10:05:01 INFO [600000004] POLL Request: from 192.168.1.105:8443, method = GET, path = /consumers/payment_processor/instances/inst_payment_01/records
+02/04/2026 10:05:02 INFO [600000004] Response body = {"batch_info":{"id":"BATCH_PAY_001","size":3},"records":[{"tripId":"TRIP_PAY_001","amount":250.50,"status":"COMPLETED","latitude":12.9352,"longitude":77.6245,"geoPointArray":[12.9352,77.6245]},{"tripId":"TRIP_PAY_002","amount":180.00,"status":"PENDING","latitude":13.0827,"longitude":80.2707,"geoPointArray":[13.0827,80.2707]},{"tripId":"TRIP_PAY_003","amount":95.75,"status":"FAILED","latitude":19.0760,"longitude":72.8777,"geoPointArray":[19.0760,72.8777]}]}
+02/04/2026 10:05:02 INFO [600000004] POLL Response statusCode = 200
+
+02/04/2026 10:05:15 INFO [600000005] POLL Request: from 10.20.30.40:9090, method = GET, path = /consumers/fraud_detection/instances/fraud_server_02/records
+02/04/2026 10:05:16 INFO [600000005] Response body = {"batch_info":{"id":"FRAUD_BATCH_X1","size":2},"records":[{"tripId":"TRIP_SUSPICIOUS_01","userId":"USR_9876","riskScore":0.89,"latitude":28.7041,"longitude":77.1025,"geoPointArray":[28.7041,77.1025],"flagged":true},{"tripId":"TRIP_SUSPICIOUS_02","userId":"USR_5432","riskScore":0.45,"latitude":12.2958,"longitude":76.6394,"geoPointArray":[12.2958,76.6394],"flagged":false}]}
+02/04/2026 10:05:16 INFO [600000005] POLL Response statusCode = 200
+
+02/04/2026 10:05:30 INFO [600000006] POLL Request: from 172.16.5.100:443, method = GET, path = /consumers/analytics_team/instances/analytics_01/records
+02/04/2026 10:05:31 INFO [600000006] Response body = {"batch_info":{"id":"ANALYTICS_2026_Q1","size":1},"records":[{"tripId":"TRIP_ANALYTICS_999","distance":45.2,"duration":3600,"latitude":18.5204,"longitude":73.8567,"geoPointArray":[18.5204,73.8567],"fare":500.00}]}
+02/04/2026 10:05:31 INFO [600000006] POLL Response statusCode = 200
+
+02/04/2026 10:06:00 INFO [600000007] POLL Request: from 192.168.50.25:8080, method = GET, path = /consumers/driver_service/instances/driver_inst_05/records
+02/04/2026 10:06:01 INFO [600000007] Response body = {"batch_info":{"id":"DRIVER_BATCH_007","size":4},"records":[{"tripId":"TRIP_DRV_001","driverId":"DRV_123","latitude":22.5726,"longitude":88.3639,"geoPointArray":[22.5726,88.3639],"status":"ACTIVE"},{"tripId":"TRIP_DRV_002","driverId":"DRV_456","latitude":23.0225,"longitude":72.5714,"geoPointArray":[23.0225,72.5714],"status":"OFFLINE"},{"tripId":"TRIP_DRV_003","driverId":"DRV_789","latitude":26.9124,"longitude":75.7873,"geoPointArray":[26.9124,75.7873],"status":"ACTIVE"},{"tripId":"TRIP_DRV_004","driverId":"DRV_321","latitude":17.3850,"longitude":78.4867,"geoPointArray":[17.3850,78.4867],"status":"BUSY"}]}
+02/04/2026 10:06:01 INFO [600000007] POLL Response statusCode = 200
+
+02/04/2026 10:06:45 INFO [600000008] POLL Request: from 10.100.200.50:5000, method = GET, path = /consumers/notification_service/instances/notif_server_01/records
+02/04/2026 10:06:46 INFO [600000008] Response body = {"batch_info":{"id":"NOTIF_BATCH_88","size":1},"records":[{"tripId":"TRIP_NOTIF_555","message":"Trip completed successfully","latitude":11.0168,"longitude":76.9558,"geoPointArray":[11.0168,76.9558],"sentAt":"2026-02-04T10:06:45Z"}]}
+02/04/2026 10:06:46 INFO [600000008] POLL Response statusCode = 200
+
+02/04/2026 10:07:10 INFO [600000009] POLL Request: from 192.168.100.75:443, method = GET, path = /consumers/customer_support/instances/support_03/records
+02/04/2026 10:07:11 INFO [600000009] Response body = {"batch_info":{"id":"SUPPORT_TICKETS","size":2},"records":[{"tripId":"TRIP_ISSUE_101","customerId":"CUST_7890","issueType":"PAYMENT","latitude":15.3173,"longitude":75.7139,"geoPointArray":[15.3173,75.7139],"priority":"HIGH"},{"tripId":"TRIP_ISSUE_102","customerId":"CUST_4561","issueType":"ROUTE","latitude":21.1458,"longitude":79.0882,"geoPointArray":[21.1458,79.0882],"priority":"MEDIUM"}]}
+02/04/2026 10:07:11 INFO [600000009] POLL Response statusCode = 200
+
+02/04/2026 10:07:55 INFO [600000010] POLL Request: from 172.31.10.20:9443, method = GET, path = /consumers/reporting_engine/instances/report_gen_01/records
+02/04/2026 10:07:56 INFO [600000010] Response body = {"batch_info":{"id":"REPORT_DAILY_001","size":5},"records":[{"tripId":"TRIP_RPT_A1","revenue":1250.00,"latitude":25.5941,"longitude":85.1376,"geoPointArray":[25.5941,85.1376]},{"tripId":"TRIP_RPT_A2","revenue":890.50,"latitude":30.7333,"longitude":76.7794,"geoPointArray":[30.7333,76.7794]},{"tripId":"TRIP_RPT_A3","revenue":2100.00,"latitude":8.5241,"longitude":76.9366,"geoPointArray":[8.5241,76.9366]},{"tripId":"TRIP_RPT_A4","revenue":450.25,"latitude":23.8103,"longitude":91.4125,"geoPointArray":[23.8103,91.4125]},{"tripId":"TRIP_RPT_A5","revenue":3200.00,"latitude":10.8505,"longitude":76.2711,"geoPointArray":[10.8505,76.2711]}]}
+02/04/2026 10:07:56 INFO [600000010] POLL Response statusCode = 200
+
+02/04/2026 10:08:30 INFO [600000011] POLL Request: from 10.50.75.150:8888, method = GET, path = /consumers/route_optimizer/instances/optimizer_v2/records
+02/04/2026 10:08:31 INFO [600000011] Response body = {"records":[{"tripId":"TRIP_OPT_X1","estimatedTime":1800,"latitude":13.3525,"longitude":74.7925,"geoPointArray":[13.3525,74.7925],"optimized":true},{"tripId":"TRIP_OPT_X2","estimatedTime":2400,"latitude":16.7050,"longitude":74.2433,"geoPointArray":[16.7050,74.2433],"optimized":false}]}
+02/04/2026 10:08:31 INFO [600000011] POLL Response statusCode = 200
+
+02/04/2026 10:09:00 INFO [600000012] POLL Request: from 192.168.1.88:7777, method = GET, path = /consumers/empty_test/instances/test_empty/records
+02/04/2026 10:09:01 INFO [600000012] Response body = {"batch_info":{"id":"EMPTY_BATCH","size":0},"records":[]}
+02/04/2026 10:09:01 INFO [600000012] POLL Response statusCode = 200
+02/04/2026 10:06:45 INFO [600000008] POLL Request: from 10.100.200.50:5000, method = GET, path = /consumers/notification_service/instances/notif_server_01/records
+02/04/2026 10:06:46 INFO [600000008] Response body = {"batch_info":{"id":"NOTIF_BATCH_88","size":1},"records":[{"tripId":"TRIP_NOTIF_555","message":"Trip completed successfully","latitude":11.0168,"longitude":76.9558,"geoPointArray":[11.0168,76.9558],"sentAt":"2026-02-04T10:06:45Z"}]}
+02/04/2026 10:06:46 INFO [600000008] POLL Response statusCode = 200
+
+02/04/2026 10:07:10 INFO [600000009] POLL Request: from 192.168.100.75:443, method = GET, path = /consumers/customer_support/instances/support_03/records
+02/04/2026 10:07:11 INFO [600000009] Response body = {"batch_info":{"id":"SUPPORT_TICKETS","size":2},"records":[{"tripId":"TRIP_ISSUE_101","customerId":"CUST_7890","issueType":"PAYMENT","latitude":15.3173,"longitude":75.7139,"geoPointArray":[15.3173,75.7139],"priority":"HIGH"},{"tripId":"TRIP_ISSUE_102","customerId":"CUST_4561","issueType":"ROUTE","latitude":21.1458,"longitude":79.0882,"geoPointArray":[21.1458,79.0882],"priority":"MEDIUM"}]}
+02/04/2026 10:07:11 INFO [600000009] POLL Response statusCode = 200
+
+02/04/2026 10:07:55 INFO [600000010] POLL Request: from 172.31.10.20:9443, method = GET, path = /consumers/reporting_engine/instances/report_gen_01/records
+02/04/2026 10:07:56 INFO [600000010] Response body = {"batch_info":{"id":"REPORT_DAILY_001","size":5},"records":[{"tripId":"TRIP_RPT_A1","revenue":1250.00,"latitude":25.5941,"longitude":85.1376,"geoPointArray":[25.5941,85.1376]},{"tripId":"TRIP_RPT_A2","revenue":890.50,"latitude":30.7333,"longitude":76.7794,"geoPointArray":[30.7333,76.7794]},{"tripId":"TRIP_RPT_A3","revenue":2100.00,"latitude":8.5241,"longitude":76.9366,"geoPointArray":[8.5241,76.9366]},{"tripId":"TRIP_RPT_A4","revenue":450.25,"latitude":23.8103,"longitude":91.4125,"geoPointArray":[23.8103,91.4125]},{"tripId":"TRIP_RPT_A5","revenue":3200.00,"latitude":10.8505,"longitude":76.2711,"geoPointArray":[10.8505,76.2711]}]}
+02/04/2026 10:07:56 INFO [600000010] POLL Response statusCode = 200
+
+02/04/2026 10:08:30 INFO [600000011] POLL Request: from 10.50.75.150:8888, method = GET, path = /consumers/route_optimizer/instances/optimizer_v2/records
+02/04/2026 10:08:31 INFO [600000011] Response body = {"records":[{"tripId":"TRIP_OPT_X1","estimatedTime":1800,"latitude":13.3525,"longitude":74.7925,"geoPointArray":[13.3525,74.7925],"optimized":true},{"tripId":"TRIP_OPT_X2","estimatedTime":2400,"latitude":16.7050,"longitude":74.2433,"geoPointArray":[16.7050,74.2433],"optimized":false}]}
+02/04/2026 10:08:31 INFO [600000011] POLL Response statusCode = 200
+
+02/04/2026 10:09:00 INFO [600000012] POLL Request: from 192.168.1.88:7777, method = GET, path = /consumers/empty_test/instances/test_empty/records
+02/04/2026 10:09:01 INFO [600000012] Response body = {"batch_info":{"id":"EMPTY_BATCH","size":0},"records":[]}
+02/04/2026 10:09:01 INFO [600000012] POLL Response statusCode = 200
+02/04/2026 10:16:30 INFO [600000015] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/billing_service/instances/bill_server/records
+02/04/2026 10:16:31 INFO [600000015] Response body = {"batch_info":{"id":"BILL_2026_02","size":1},"records":[{"tripId":"TRIP_BILL_555","totalAmount":1250.75,"taxAmount":125.08,"latitude":19.0760,"longitude":72.8777,"geoPointArray":[19.0760,72.8777],"paymentMethod":"CARD"}]}
+02/04/2026 10:16:31 INFO [600000015] POLL Response statusCode = 200
+
+02/04/2026 10:17:45 INFO [600000016] POLL Request: from 172.20.1.100:9000, method = GET, path = /consumers/surge_pricing/instances/surge_v3/records
+02/04/2026 10:17:46 INFO [600000016] Response body = {"records":[{"tripId":"TRIP_SURGE_X","surgeMultiplier":2.5,"latitude":28.7041,"longitude":77.1025,"geoPointArray":[28.7041,77.1025],"zone":"AIRPORT"},{"tripId":"TRIP_SURGE_Y","surgeMultiplier":1.8,"latitude":12.2958,"longitude":76.6394,"geoPointArray":[12.2958,76.6394],"zone":"DOWNTOWN"}]}
+02/04/2026 10:17:46 INFO [600000016] POLL Response statusCode = 200
+
+02/04/2026 10:18:20 WARN [600000017] POLL Request: from 192.168.99.99:5555, method = GET, path = /consumers/maintenance_alerts/instances/maint_01/records
+02/04/2026 10:18:21 WARN [600000017] Response body = {"batch_info":{"id":"MAINT_WARN","size":3},"records":[{"tripId":"TRIP_M1","alert":"Low fuel","latitude":22.5726,"longitude":88.3639,"geoPointArray":[22.5726,88.3639]},{"tripId":"TRIP_M2","alert":"Tire pressure","latitude":23.0225,"longitude":72.5714,"geoPointArray":[23.0225,72.5714]},{"tripId":"TRIP_M3","alert":"Engine check","latitude":26.9124,"longitude":75.7873,"geoPointArray":[26.9124,75.7873]}]}
+02/04/2026 10:18:21 WARN [600000017] POLL Response statusCode = 200
+
+02/04/2026 10:19:00 INFO [600000018] POLL Request: from 10.50.50.50:7070, method = GET, path = /consumers/ratings_service/instances/rating_inst/records
+02/04/2026 10:19:01 INFO [600000018] Response body = {"batch_info":{"id":"RATINGS_BATCH","size":1},"records":[{"tripId":"TRIP_RATE_101","driverRating":4.8,"customerRating":4.5,"latitude":11.0168,"longitude":76.9558,"geoPointArray":[11.0168,76.9558],"feedback":"Great service!"}]}
+02/04/2026 10:19:01 INFO [600000018] POLL Response statusCode = 200
+02/04/2026 10:00:10 INFO [600000003] POLL Request: from 192.168.1.200:443, method = GET, path = /consumers/test_group/instances/inst_99/records
+02/04/2026 10:00:11 INFO [600000003] Response body = {"batch_info":{"id":"TEST","size":1},"records":[{"tripId":"TRIP_123","latitude":12.9716,"longitude":77.5946,"geoPointArray":[12.9716,77.5946],"status":"ACTIVE"}]}
+02/04/2026 10:00:11 INFO [600000003] POLL Response statusCode = 200
+02/04/2026 10:05:01 INFO [600000004] POLL Request: from 192.168.1.105:8443, method = GET, path = /consumers/payment_processor/instances/inst_payment_01/records
+02/04/2026 10:05:02 INFO [600000004] Response body = {"batch_info":{"id":"BATCH_PAY_001","size":3},"records":[{"tripId":"TRIP_PAY_001","amount":250.50,"status":"COMPLETED","latitude":12.9352,"longitude":77.6245,"geoPointArray":[12.9352,77.6245]},{"tripId":"TRIP_PAY_002","amount":180.00,"status":"PENDING","latitude":13.0827,"longitude":80.2707,"geoPointArray":[13.0827,80.2707]},{"tripId":"TRIP_PAY_003","amount":95.75,"status":"FAILED","latitude":19.0760,"longitude":72.8777,"geoPointArray":[19.0760,72.8777]}]}
+02/04/2026 10:05:02 INFO [600000004] POLL Response statusCode = 200
+
+02/04/2026 10:05:15 INFO [600000005] POLL Request: from 10.20.30.40:9090, method = GET, path = /consumers/fraud_detection/instances/fraud_server_02/records
+02/04/2026 10:05:16 INFO [600000005] Response body = {"batch_info":{"id":"FRAUD_BATCH_X1","size":2},"records":[{"tripId":"TRIP_SUSPICIOUS_01","userId":"USR_9876","riskScore":0.89,"latitude":28.7041,"longitude":77.1025,"geoPointArray":[28.7041,77.1025],"flagged":true},{"tripId":"TRIP_SUSPICIOUS_02","userId":"USR_5432","riskScore":0.45,"latitude":12.2958,"longitude":76.6394,"geoPointArray":[12.2958,76.6394],"flagged":false}]}
+02/04/2026 10:05:16 INFO [600000005] POLL Response statusCode = 200
+
+02/04/2026 10:05:30 INFO [600000006] POLL Request: from 172.16.5.100:443, method = GET, path = /consumers/analytics_team/instances/analytics_01/records
+02/04/2026 10:05:31 INFO [600000006] Response body = {"batch_info":{"id":"ANALYTICS_2026_Q1","size":1},"records":[{"tripId":"TRIP_ANALYTICS_999","distance":45.2,"duration":3600,"latitude":18.5204,"longitude":73.8567,"geoPointArray":[18.5204,73.8567],"fare":500.00}]}
+02/04/2026 10:05:31 INFO [600000006] POLL Response statusCode = 200
+
+02/04/2026 10:06:00 INFO [600000007] POLL Request: from 192.168.50.25:8080, method = GET, path = /consumers/driver_service/instances/driver_inst_05/records
+02/04/2026 10:06:01 INFO [600000007] Response body = {"batch_info":{"id":"DRIVER_BATCH_007","size":4},"records":[{"tripId":"TRIP_DRV_001","driverId":"DRV_123","latitude":22.5726,"longitude":88.3639,"geoPointArray":[22.5726,88.3639],"status":"ACTIVE"},{"tripId":"TRIP_DRV_002","driverId":"DRV_456","latitude":23.0225,"longitude":72.5714,"geoPointArray":[23.0225,72.5714],"status":"OFFLINE"},{"tripId":"TRIP_DRV_003","driverId":"DRV_789","latitude":26.9124,"longitude":75.7873,"geoPointArray":[26.9124,75.7873],"status":"ACTIVE"},{"tripId":"TRIP_DRV_004","driverId":"DRV_321","latitude":17.3850,"longitude":78.4867,"geoPointArray":[17.3850,78.4867],"status":"BUSY"}]}
+02/04/2026 10:06:01 INFO [600000007] POLL Response statusCode = 200
+
+02/04/2026 10:06:45 INFO [600000008] POLL Request: from 10.100.200.50:5000, method = GET, path = /consumers/notification_service/instances/notif_server_01/records
+02/04/2026 10:06:46 INFO [600000008] Response body = {"batch_info":{"id":"NOTIF_BATCH_88","size":1},"records":[{"tripId":"TRIP_NOTIF_555","message":"Trip completed successfully","latitude":11.0168,"longitude":76.9558,"geoPointArray":[11.0168,76.9558],"sentAt":"2026-02-04T10:06:45Z"}]}
+02/04/2026 10:06:46 INFO [600000008] POLL Response statusCode = 200
+
+02/04/2026 10:07:10 INFO [600000009] POLL Request: from 192.168.100.75:443, method = GET, path = /consumers/customer_support/instances/support_03/records
+02/04/2026 10:07:11 INFO [600000009] Response body = {"batch_info":{"id":"SUPPORT_TICKETS","size":2},"records":[{"tripId":"TRIP_ISSUE_101","customerId":"CUST_7890","issueType":"PAYMENT","latitude":15.3173,"longitude":75.7139,"geoPointArray":[15.3173,75.7139],"priority":"HIGH"},{"tripId":"TRIP_ISSUE_102","customerId":"CUST_4561","issueType":"ROUTE","latitude":21.1458,"longitude":79.0882,"geoPointArray":[21.1458,79.0882],"priority":"MEDIUM"}]}
+02/04/2026 10:07:11 INFO [600000009] POLL Response statusCode = 200
+
+02/04/2026 10:07:55 INFO [600000010] POLL Request: from 172.31.10.20:9443, method = GET, path = /consumers/reporting_engine/instances/report_gen_01/records
+02/04/2026 10:07:56 INFO [600000010] Response body = {"batch_info":{"id":"REPORT_DAILY_001","size":5},"records":[{"tripId":"TRIP_RPT_A1","revenue":1250.00,"latitude":25.5941,"longitude":85.1376,"geoPointArray":[25.5941,85.1376]},{"tripId":"TRIP_RPT_A2","revenue":890.50,"latitude":30.7333,"longitude":76.7794,"geoPointArray":[30.7333,76.7794]},{"tripId":"TRIP_RPT_A3","revenue":2100.00,"latitude":8.5241,"longitude":76.9366,"geoPointArray":[8.5241,76.9366]},{"tripId":"TRIP_RPT_A4","revenue":450.25,"latitude":23.8103,"longitude":91.4125,"geoPointArray":[23.8103,91.4125]},{"tripId":"TRIP_RPT_A5","revenue":3200.00,"latitude":10.8505,"longitude":76.2711,"geoPointArray":[10.8505,76.2711]}]}
+02/04/2026 10:07:56 INFO [600000010] POLL Response statusCode = 200
+02/04/2026 10:08:30 INFO [600000011] POLL Request: from 10.50.75.150:8888, method = GET, path = /consumers/route_optimizer/instances/optimizer_v2/records
+02/04/2026 10:08:31 INFO [600000011] Response body = {"records":[{"tripId":"TRIP_OPT_X1","estimatedTime":1800,"latitude":13.3525,"longitude":74.7925,"geoPointArray":[13.3525,74.7925],"optimized":true},{"tripId":"TRIP_OPT_X2","estimatedTime":2400,"latitude":16.7050,"longitude":74.2433,"geoPointArray":[16.7050,74.2433],"optimized":false}]}
+02/04/2026 10:08:31 INFO [600000011] POLL Response statusCode = 200
+
+02/04/2026 10:09:00 INFO [600000012] POLL Request: from 192.168.1.88:7777, method = GET, path = /consumers/empty_test/instances/test_empty/records
+02/04/2026 10:09:01 INFO [600000012] Response body = {"batch_info":{"id":"EMPTY_BATCH","size":0},"records":[]}
+02/04/2026 10:09:01 INFO [600000012] POLL Response statusCode = 200
+02/04/2026 10:16:30 INFO [600000015] POLL Request: from 10.10.10.10:443, method = GET, path = /consumers/billing_service/instances/bill_server/records
+02/04/2026 10:16:31 INFO [600000015] Response body = {"batch_info":{"id":"BILL_2026_02","size":1},"records":[{"tripId":"TRIP_BILL_555","totalAmount":1250.75,"taxAmount":125.08,"latitude":19.0760,"longitude":72.8777,"geoPointArray":[19.0760,72.8777],"paymentMethod":"CARD"}]}
+02/04/2026 10:16:31 INFO [600000015] POLL Response statusCode = 200
+
+02/04/2026 10:17:45 INFO [600000016] POLL Request: from 172.20.1.100:9000, method = GET, path = /consumers/surge_pricing/instances/surge_v3/records
+02/04/2026 10:17:46 INFO [600000016] Response body = {"records":[{"tripId":"TRIP_SURGE_X","surgeMultiplier":2.5,"latitude":28.7041,"longitude":77.1025,"geoPointArray":[28.7041,77.1025],"zone":"AIRPORT"},{"tripId":"TRIP_SURGE_Y","surgeMultiplier":1.8,"latitude":12.2958,"longitude":76.6394,"geoPointArray":[12.2958,76.6394],"zone":"DOWNTOWN"}]}
+02/04/2026 10:17:46 INFO [600000016] POLL Response statusCode = 200
+
+02/04/2026 10:18:20 WARN [600000017] POLL Request: from 192.168.99.99:5555, method = GET, path = /consumers/maintenance_alerts/instances/maint_01/records
+02/04/2026 10:18:21 WARN [600000017] Response body = {"batch_info":{"id":"MAINT_WARN","size":3},"records":[{"tripId":"TRIP_M1","alert":"Low fuel","latitude":22.5726,"longitude":88.3639,"geoPointArray":[22.5726,88.3639]},{"tripId":"TRIP_M2","alert":"Tire pressure","latitude":23.0225,"longitude":72.5714,"geoPointArray":[23.0225,72.5714]},{"tripId":"TRIP_M3","alert":"Engine check","latitude":26.9124,"longitude":75.7873,"geoPointArray":[26.9124,75.7873]}]}
+02/04/2026 10:18:21 WARN [600000017] POLL Response statusCode = 200
+
+02/04/2026 10:19:00 INFO [600000018] POLL Request: from 10.50.50.50:7070, method = GET, path = /consumers/ratings_service/instances/rating_inst/records
+02/04/2026 10:19:01 INFO [600000018] Response body = {"batch_info":{"id":"RATINGS_BATCH","size":1},"records":[{"tripId":"TRIP_RATE_101","driverRating":4.8,"customerRating":4.5,"latitude":11.0168,"longitude":76.9558,"geoPointArray":[11.0168,76.9558],"feedback":"Great service!"}]}
+02/04/2026 10:19:01 INFO [600000018] POLL Response statusCode = 200
+02/04/2026 10:00:10 INFO [600000003] POLL Request: from 192.168.1.200:443, method = GET, path = /consumers/test_group/instances/inst_99/records
+02/04/2026 10:00:11 INFO [600000003] Response body = {"batch_info":{"id":"TEST","size":1},"records":[{"tripId":"TRIP_123","latitude":12.9716,"longitude":77.5946,"geoPointArray":[12.9716,77.5946],"status":"ACTIVE"}]}
+02/04/2026 10:00:11 INFO [600000003] POLL Response statusCode = 200
+02/04/2026 10:05:01 INFO [600000004] POLL Request: from 192.168.1.105:8443, method = GET, path = /consumers/payment_processor/instances/inst_payment_01/records
+02/04/2026 10:05:02 INFO [600000004] Response body = {"batch_info":{"id":"BATCH_PAY_001","size":3},"records":[{"tripId":"TRIP_PAY_001","amount":250.50,"status":"COMPLETED","latitude":12.9352,"longitude":77.6245,"geoPointArray":[12.9352,77.6245]},{"tripId":"TRIP_PAY_002","amount":180.00,"status":"PENDING","latitude":13.0827,"longitude":80.2707,"geoPointArray":[13.0827,80.2707]},{"tripId":"TRIP_PAY_003","amount":95.75,"status":"FAILED","latitude":19.0760,"longitude":72.8777,"geoPointArray":[19.0760,72.8777]}]}
+02/04/2026 10:05:02 INFO [600000004] POLL Response statusCode = 200
+
+02/04/2026 10:05:15 INFO [600000005] POLL Request: from 10.20.30.40:9090, method = GET, path = /consumers/fraud_detection/instances/fraud_server_02/records
+02/04/2026 10:05:16 INFO [600000005] Response body = {"batch_info":{"id":"FRAUD_BATCH_X1","size":2},"records":[{"tripId":"TRIP_SUSPICIOUS_01","userId":"USR_9876","riskScore":0.89,"latitude":28.7041,"longitude":77.1025,"geoPointArray":[28.7041,77.1025],"flagged":true},{"tripId":"TRIP_SUSPICIOUS_02","userId":"USR_5432","riskScore":0.45,"latitude":12.2958,"longitude":76.6394,"geoPointArray":[12.2958,76.6394],"flagged":false}]}
+02/04/2026 10:05:16 INFO [600000005] POLL Response statusCode = 200
+
+02/04/2026 10:05:30 INFO [600000006] POLL Request: from 172.16.5.100:443, method = GET, path = /consumers/analytics_team/instances/analytics_01/records
+02/04/2026 10:05:31 INFO [600000006] Response body = {"batch_info":{"id":"ANALYTICS_2026_Q1","size":1},"records":[{"tripId":"TRIP_ANALYTICS_999","distance":45.2,"duration":3600,"latitude":18.5204,"longitude":73.8567,"geoPointArray":[18.5204,73.8567],"fare":500.00}]}
+02/04/2026 10:05:31 INFO [600000006] POLL Response statusCode = 200
+
+02/04/2026 10:06:00 INFO [600000007] POLL Request: from 192.168.50.25:8080, method = GET, path = /consumers/driver_service/instances/driver_inst_05/records
+02/04/2026 10:06:01 INFO [600000007] Response body = {"batch_info":{"id":"DRIVER_BATCH_007","size":4},"records":[{"tripId":"TRIP_DRV_001","driverId":"DRV_123","latitude":22.5726,"longitude":88.3639,"geoPointArray":[22.5726,88.3639],"status":"ACTIVE"},{"tripId":"TRIP_DRV_002","driverId":"DRV_456","latitude":23.0225,"longitude":72.5714,"geoPointArray":[23.0225,72.5714],"status":"OFFLINE"},{"tripId":"TRIP_DRV_003","driverId":"DRV_789","latitude":26.9124,"longitude":75.7873,"geoPointArray":[26.9124,75.7873],"status":"ACTIVE"},{"tripId":"TRIP_DRV_004","driverId":"DRV_321","latitude":17.3850,"longitude":78.4867,"geoPointArray":[17.3850,78.4867],"status":"BUSY"}]}
+02/04/2026 10:06:01 INFO [600000007] POLL Response statusCode = 200
+
+02/04/2026 10:06:45 INFO [600000008] POLL Request: from 10.100.200.50:5000, method = GET, path = /consumers/notification_service/instances/notif_server_01/records
+02/04/2026 10:06:46 INFO [600000008] Response body = {"batch_info":{"id":"NOTIF_BATCH_88","size":1},"records":[{"tripId":"TRIP_NOTIF_555","message":"Trip completed successfully","latitude":11.0168,"longitude":76.9558,"geoPointArray":[11.0168,76.9558],"sentAt":"2026-02-04T10:06:45Z"}]}
+02/04/2026 10:06:46 INFO [600000008] POLL Response statusCode = 200
+
+02/04/2026 10:07:10 INFO [600000009] POLL Request: from 192.168.100.75:443, method = GET, path = /consumers/customer_support/instances/support_03/records
+02/04/2026 10:07:11 INFO [600000009] Response body = {"batch_info":{"id":"SUPPORT_TICKETS","size":2},"records":[{"tripId":"TRIP_ISSUE_101","customerId":"CUST_7890","issueType":"PAYMENT","latitude":15.3173,"longitude":75.7139,"geoPointArray":[15.3173,75.7139],"priority":"HIGH"},{"tripId":"TRIP_ISSUE_102","customerId":"CUST_4561","issueType":"ROUTE","latitude":21.1458,"longitude":79.0882,"geoPointArray":[21.1458,79.0882],"priority":"MEDIUM"}]}
+02/04/2026 10:07:11 INFO [600000009] POLL Response statusCode = 200
+
+02/04/2026 10:07:55 INFO [600000010] POLL Request: from 172.31.10.20:9443, method = GET, path = /consumers/reporting_engine/instances/report_gen_01/records
+02/04/2026 10:07:56 INFO [600000010] Response body = {"batch_info":{"id":"REPORT_DAILY_001","size":5},"records":[{"tripId":"TRIP_RPT_A1","revenue":1250.00,"latitude":25.5941,"longitude":85.1376,"geoPointArray":[25.5941,85.1376]},{"tripId":"TRIP_RPT_A2","revenue":890.50,"latitude":30.7333,"longitude":76.7794,"geoPointArray":[30.7333,76.7794]},{"tripId":"TRIP_RPT_A3","revenue":2100.00,"latitude":8.5241,"longitude":76.9366,"geoPointArray":[8.5241,76.9366]},{"tripId":"TRIP_RPT_A4","revenue":450.25,"latitude":23.8103,"longitude":91.4125,"geoPointArray":[23.8103,91.4125]},{"tripId":"TRIP_RPT_A5","revenue":3200.00,"latitude":10.8505,"longitude":76.2711,"geoPointArray":[10.8505,76.2711]}]}
+02/04/2026 10:07:56 INFO [600000010] POLL Response statusCode = 200
+02/04/2026 10:00:10 INFO [600000003] POLL Request: from 192.168.1.200:443, method = GET, path = /consumers/test_group/instances/inst_99/records
+02/04/2026 10:00:11 INFO [600000003] Response body = {"batch_info":{"id":"TEST","size":1},"records":[{"tripId":"TRIP_123","latitude":12.9716,"longitude":77.5946,"geoPointArray":[12.9716,77.5946],"status":"ACTIVE"}]}
+02/04/2026 10:00:11 INFO [600000003] POLL Response statusCode = 200
+02/04/2026 10:05:01 INFO [600000004] POLL Request: from 192.168.1.105:8443, method = GET, path = /consumers/payment_processor/instances/inst_payment_01/records
+02/04/2026 10:05:02 INFO [600000004] Response body = {"batch_info":{"id":"BATCH_PAY_001","size":3},"records":[{"tripId":"TRIP_PAY_001","amount":250.50,"status":"COMPLETED","latitude":12.9352,"longitude":77.6245,"geoPointArray":[12.9352,77.6245]},{"tripId":"TRIP_PAY_002","amount":180.00,"status":"PENDING","latitude":13.0827,"longitude":80.2707,"geoPointArray":[13.0827,80.2707]},{"tripId":"TRIP_PAY_003","amount":95.75,"status":"FAILED","latitude":19.0760,"longitude":72.8777,"geoPointArray":[19.0760,72.8777]}]}
+02/04/2026 10:05:02 INFO [600000004] POLL Response statusCode = 200
+
+02/04/2026 10:05:15 INFO [600000005] POLL Request: from 10.20.30.40:9090, method = GET, path = /consumers/fraud_detection/instances/fraud_server_02/records
+02/04/2026 10:05:16 INFO [600000005] Response body = {"batch_info":{"id":"FRAUD_BATCH_X1","size":2},"records":[{"tripId":"TRIP_SUSPICIOUS_01","userId":"USR_9876","riskScore":0.89,"latitude":28.7041,"longitude":77.1025,"geoPointArray":[28.7041,77.1025],"flagged":true},{"tripId":"TRIP_SUSPICIOUS_02","userId":"USR_5432","riskScore":0.45,"latitude":12.2958,"longitude":76.6394,"geoPointArray":[12.2958,76.6394],"flagged":false}]}
+02/04/2026 10:05:16 INFO [600000005] POLL Response statusCode = 200
+
+02/04/2026 10:05:30 INFO [600000006] POLL Request: from 172.16.5.100:443, method = GET, path = /consumers/analytics_team/instances/analytics_01/records
+02/04/2026 10:05:31 INFO [600000006] Response body = {"batch_info":{"id":"ANALYTICS_2026_Q1","size":1},"records":[{"tripId":"TRIP_ANALYTICS_999","distance":45.2,"duration":3600,"latitude":18.5204,"longitude":73.8567,"geoPointArray":[18.5204,73.8567],"fare":500.00}]}
+02/04/2026 10:05:31 INFO [600000006] POLL Response statusCode = 200
+
+02/04/2026 10:06:00 INFO [600000007] POLL Request: from 192.168.50.25:8080, method = GET, path = /consumers/driver_service/instances/driver_inst_05/records
+02/04/2026 10:06:01 INFO [600000007] Response body = {"batch_info":{"id":"DRIVER_BATCH_007","size":4},"records":[{"tripId":"TRIP_DRV_001","driverId":"DRV_123","latitude":22.5726,"longitude":88.3639,"geoPointArray":[22.5726,88.3639],"status":"ACTIVE"},{"tripId":"TRIP_DRV_002","driverId":"DRV_456","latitude":23.0225,"longitude":72.5714,"geoPointArray":[23.0225,72.5714],"status":"OFFLINE"},{"tripId":"TRIP_DRV_003","driverId":"DRV_789","latitude":26.9124,"longitude":75.7873,"geoPointArray":[26.9124,75.7873],"status":"ACTIVE"},{"tripId":"TRIP_DRV_004","driverId":"DRV_321","latitude":17.3850,"longitude":78.4867,"geoPointArray":[17.3850,78.4867],"status":"BUSY"}]}
+02/04/2026 10:06:01 INFO [600000007] POLL Response statusCode = 200
+
+02/04/2026 10:06:45 INFO [600000008] POLL Request: from 10.100.200.50:5000, method = GET, path = /consumers/notification_service/instances/notif_server_01/records
+02/04/2026 10:06:46 INFO [600000008] Response body = {"batch_info":{"id":"NOTIF_BATCH_88","size":1},"records":[{"tripId":"TRIP_NOTIF_555","message":"Trip completed successfully","latitude":11.0168,"longitude":76.9558,"geoPointArray":[11.0168,76.9558],"sentAt":"2026-02-04T10:06:45Z"}]}
+02/04/2026 10:06:46 INFO [600000008] POLL Response statusCode = 200
+
+02/04/2026 10:07:10 INFO [600000009] POLL Request: from 192.168.100.75:443, method = GET, path = /consumers/customer_support/instances/support_03/records
+02/04/2026 10:07:11 INFO [600000009] Response body = {"batch_info":{"id":"SUPPORT_TICKETS","size":2},"records":[{"tripId":"TRIP_ISSUE_101","customerId":"CUST_7890","issueType":"PAYMENT","latitude":15.3173,"longitude":75.7139,"geoPointArray":[15.3173,75.7139],"priority":"HIGH"},{"tripId":"TRIP_ISSUE_102","customerId":"CUST_4561","issueType":"ROUTE","latitude":21.1458,"longitude":79.0882,"geoPointArray":[21.1458,79.0882],"priority":"MEDIUM"}]}
+02/04/2026 10:07:11 INFO [600000009] POLL Response statusCode = 200
+
+02/04/2026 10:07:55 INFO [600000010] POLL Request: from 172.31.10.20:9443, method = GET, path = /consumers/reporting_engine/instances/report_gen_01/records
+02/04/2026 10:07:56 INFO [600000010] Response body = {"batch_info":{"id":"REPORT_DAILY_001","size":5},"records":[{"tripId":"TRIP_RPT_A1","revenue":1250.00,"latitude":25.5941,"longitude":85.1376,"geoPointArray":[25.5941,85.1376]},{"tripId":"TRIP_RPT_A2","revenue":890.50,"latitude":30.7333,"longitude":76.7794,"geoPointArray":[30.7333,76.7794]},{"tripId":"TRIP_RPT_A3","revenue":2100.00,"latitude":8.5241,"longitude":76.9366,"geoPointArray":[8.5241,76.9366]},{"tripId":"TRIP_RPT_A4","revenue":450.25,"latitude":23.8103,"longitude":91.4125,"geoPointArray":[23.8103,91.4125]},{"tripId":"TRIP_RPT_A5","revenue":3200.00,"latitude":10.8505,"longitude":76.2711,"geoPointArray":[10.8505,76.2711]}]}
+02/04/2026 10:07:56 INFO [600000010] POLL Response statusCode = 200
+02/04/2026 10:06:00 INFO [600000007] POLL Request: from 192.168.50.25:8080, method = GET, path = /consumers/driver_service/instances/driver_inst_05/records
+02/04/2026 10:06:01 INFO [600000007] Response body = {"batch_info":{"id":"DRIVER_BATCH_007","size":4},"records":[{"tripId":"TRIP_DRV_001","driverId":"DRV_123","latitude":22.5726,"longitude":88.3639,"geoPointArray":[22.5726,88.3639],"status":"ACTIVE"},{"tripId":"TRIP_DRV_002","driverId":"DRV_456","latitude":23.0225,"longitude":72.5714,"geoPointArray":[23.0225,72.5714],"status":"OFFLINE"},{"tripId":"TRIP_DRV_003","driverId":"DRV_789","latitude":26.9124,"longitude":75.7873,"geoPointArray":[26.9124,75.7873],"status":"ACTIVE"},{"tripId":"TRIP_DRV_004","driverId":"DRV_321","latitude":17.3850,"longitude":78.4867,"geoPointArray":[17.3850,78.4867],"status":"BUSY"}]}
+02/04/2026 10:06:01 INFO [600000007] POLL Response statusCode = 200
+
+02/04/2026 10:06:45 INFO [600000008] POLL Request: from 10.100.200.50:5000, method = GET, path = /consumers/notification_service/instances/notif_server_01/records
+02/04/2026 10:06:46 INFO [600000008] Response body = {"batch_info":{"id":"NOTIF_BATCH_88","size":1},"records":[{"tripId":"TRIP_NOTIF_555","message":"Trip completed successfully","latitude":11.0168,"longitude":76.9558,"geoPointArray":[11.0168,76.9558],"sentAt":"2026-02-04T10:06:45Z"}]}
+02/04/2026 10:06:46 INFO [600000008] POLL Response statusCode = 200
+
+02/04/2026 10:07:10 INFO [600000009] POLL Request: from 192.168.100.75:443, method = GET, path = /consumers/customer_support/instances/support_03/records
+02/04/2026 10:07:11 INFO [600000009] Response body = {"batch_info":{"id":"SUPPORT_TICKETS","size":2},"records":[{"tripId":"TRIP_ISSUE_101","customerId":"CUST_7890","issueType":"PAYMENT","latitude":15.3173,"longitude":75.7139,"geoPointArray":[15.3173,75.7139],"priority":"HIGH"},{"tripId":"TRIP_ISSUE_102","customerId":"CUST_4561","issueType":"ROUTE","latitude":21.1458,"longitude":79.0882,"geoPointArray":[21.1458,79.0882],"priority":"MEDIUM"}]}
+02/04/2026 10:07:11 INFO [600000009] POLL Response statusCode = 200
+
+02/04/2026 10:07:55 INFO [600000010] POLL Request: from 172.31.10.20:9443, method = GET, path = /consumers/reporting_engine/instances/report_gen_01/records
+02/04/2026 10:07:56 INFO [600000010] Response body = {"batch_info":{"id":"REPORT_DAILY_001","size":5},"records":[{"tripId":"TRIP_RPT_A1","revenue":1250.00,"latitude":25.5941,"longitude":85.1376,"geoPointArray":[25.5941,85.1376]},{"tripId":"TRIP_RPT_A2","revenue":890.50,"latitude":30.7333,"longitude":76.7794,"geoPointArray":[30.7333,76.7794]},{"tripId":"TRIP_RPT_A3","revenue":2100.00,"latitude":8.5241,"longitude":76.9366,"geoPointArray":[8.5241,76.9366]},{"tripId":"TRIP_RPT_A4","revenue":450.25,"latitude":23.8103,"longitude":91.4125,"geoPointArray":[23.8103,91.4125]},{"tripId":"TRIP_RPT_A5","revenue":3200.00,"latitude":10.8505,"longitude":76.2711,"geoPointArray":[10.8505,76.2711]}]}
+02/04/2026 10:07:56 INFO [600000010] POLL Response statusCode = 200
+02/04/2026 10:07:55 INFO [600000010] POLL Request: from 172.31.10.20:9443, method = GET, path = /consumers/reporting_engine/instances/report_gen_01/records
+02/04/2026 10:07:56 INFO [600000010] Response body = {"batch_info":{"id":"REPORT_DAILY_001","size":5},"records":[{"tripId":"TRIP_RPT_A1","revenue":1250.00,"latitude":25.5941,"longitude":85.1376,"geoPointArray":[25.5941,85.1376]},{"tripId":"TRIP_RPT_A2","revenue":890.50,"latitude":30.7333,"longitude":76.7794,"geoPointArray":[30.7333,76.7794]},{"tripId":"TRIP_RPT_A3","revenue":2100.00,"latitude":8.5241,"longitude":76.9366,"geoPointArray":[8.5241,76.9366]},{"tripId":"TRIP_RPT_A4","revenue":450.25,"latitude":23.8103,"longitude":91.4125,"geoPointArray":[23.8103,91.4125]},{"tripId":"TRIP_RPT_A5","revenue":3200.00,"latitude":10.8505,"longitude":76.2711,"geoPointArray":[10.8505,76.2711]}]}
+02/04/2026 10:07:56 INFO [600000010] POLL Response statusCode = 200
+02/04/2026 10:06:00 INFO [600000007] POLL Request: from 192.168.50.25:8080, method = GET, path = /consumers/driver_service/instances/driver_inst_05/records
+02/04/2026 10:06:01 INFO [600000007] Response body = {"batch_info":{"id":"DRIVER_BATCH_007","size":4},"records":[{"tripId":"TRIP_DRV_001","driverId":"DRV_123","latitude":22.5726,"longitude":88.3639,"geoPointArray":[22.5726,88.3639],"status":"ACTIVE"},{"tripId":"TRIP_DRV_002","driverId":"DRV_456","latitude":23.0225,"longitude":72.5714,"geoPointArray":[23.0225,72.5714],"status":"OFFLINE"},{"tripId":"TRIP_DRV_003","driverId":"DRV_789","latitude":26.9124,"longitude":75.7873,"geoPointArray":[26.9124,75.7873],"status":"ACTIVE"},{"tripId":"TRIP_DRV_004","driverId":"DRV_321","latitude":17.3850,"longitude":78.4867,"geoPointArray":[17.3850,78.4867],"status":"BUSY"}]}
+02/04/2026 10:06:01 INFO [600000007] POLL Response statusCode = 200
+
+02/04/2026 10:06:45 INFO [600000008] POLL Request: from 10.100.200.50:5000, method = GET, path = /consumers/notification_service/instances/notif_server_01/records
+02/04/2026 10:06:46 INFO [600000008] Response body = {"batch_info":{"id":"NOTIF_BATCH_88","size":1},"records":[{"tripId":"TRIP_NOTIF_555","message":"Trip completed successfully","latitude":11.0168,"longitude":76.9558,"geoPointArray":[11.0168,76.9558],"sentAt":"2026-02-04T10:06:45Z"}]}
+02/04/2026 10:06:46 INFO [600000008] POLL Response statusCode = 200
+
+02/04/2026 10:07:10 INFO [600000009] POLL Request: from 192.168.100.75:443, method = GET, path = /consumers/customer_support/instances/support_03/records
+02/04/2026 10:07:11 INFO [600000009] Response body = {"batch_info":{"id":"SUPPORT_TICKETS","size":2},"records":[{"tripId":"TRIP_ISSUE_101","customerId":"CUST_7890","issueType":"PAYMENT","latitude":15.3173,"longitude":75.7139,"geoPointArray":[15.3173,75.7139],"priority":"HIGH"},{"tripId":"TRIP_ISSUE_102","customerId":"CUST_4561","issueType":"ROUTE","latitude":21.1458,"longitude":79.0882,"geoPointArray":[21.1458,79.0882],"priority":"MEDIUM"}]}
+02/04/2026 10:07:11 INFO [600000009] POLL Response statusCode = 200
+
+02/04/2026 10:07:55 INFO [600000010] POLL Request: from 172.31.10.20:9443, method = GET, path = /consumers/reporting_engine/instances/report_gen_01/records
+02/04/2026 10:07:56 INFO [600000010] Response body = {"batch_info":{"id":"REPORT_DAILY_001","size":5},"records":[{"tripId":"TRIP_RPT_A1","revenue":1250.00,"latitude":25.5941,"longitude":85.1376,"geoPointArray":[25.5941,85.1376]},{"tripId":"TRIP_RPT_A2","revenue":890.50,"latitude":30.7333,"longitude":76.7794,"geoPointArray":[30.7333,76.7794]},{"tripId":"TRIP_RPT_A3","revenue":2100.00,"latitude":8.5241,"longitude":76.9366,"geoPointArray":[8.5241,76.9366]},{"tripId":"TRIP_RPT_A4","revenue":450.25,"latitude":23.8103,"longitude":91.4125,"geoPointArray":[23.8103,91.4125]},{"tripId":"TRIP_RPT_A5","revenue":3200.00,"latitude":10.8505,"longitude":76.2711,"geoPointArray":[10.8505,76.2711]}]}
+02/04/2026 10:07:56 INFO [600000010] POLL Response statusCode = 200
+02/04/2026 10:07:10 INFO [600000009] POLL Request: from 192.168.100.75:443, method = GET, path = /consumers/customer_support/instances/support_03/records
+02/04/2026 10:07:11 INFO [600000009] Response body = {"batch_info":{"id":"SUPPORT_TICKETS","size":2},"records":[{"tripId":"TRIP_ISSUE_101","customerId":"CUST_7890","issueType":"PAYMENT","latitude":15.3173,"longitude":75.7139,"geoPointArray":[15.3173,75.7139],"priority":"HIGH"},{"tripId":"TRIP_ISSUE_102","customerId":"CUST_4561","issueType":"ROUTE","latitude":21.1458,"longitude":79.0882,"geoPointArray":[21.1458,79.0882],"priority":"MEDIUM"}]}
+02/04/2026 10:07:11 INFO [600000009] POLL Response statusCode = 200
+
+02/04/2026 10:07:55 INFO [600000010] POLL Request: from 172.31.10.20:9443, method = GET, path = /consumers/reporting_engine/instances/report_gen_01/records
+02/04/2026 10:07:56 INFO [600000010] Response body = {"batch_info":{"id":"REPORT_DAILY_001","size":5},"records":[{"tripId":"TRIP_RPT_A1","revenue":1250.00,"latitude":25.5941,"longitude":85.1376,"geoPointArray":[25.5941,85.1376]},{"tripId":"TRIP_RPT_A2","revenue":890.50,"latitude":30.7333,"longitude":76.7794,"geoPointArray":[30.7333,76.7794]},{"tripId":"TRIP_RPT_A3","revenue":2100.00,"latitude":8.5241,"longitude":76.9366,"geoPointArray":[8.5241,76.9366]},{"tripId":"TRIP_RPT_A4","revenue":450.25,"latitude":23.8103,"longitude":91.4125,"geoPointArray":[23.8103,91.4125]},{"tripId":"TRIP_RPT_A5","revenue":3200.00,"latitude":10.8505,"longitude":76.2711,"geoPointArray":[10.8505,76.2711]}]}
+02/04/2026 10:07:56 INFO [600000010] POLL Response statusCode = 200
+02/04/2026 10:07:55 INFO [600000010] POLL Request: from 172.31.10.20:9443, method = GET, path = /consumers/reporting_engine/instances/report_gen_01/records
+02/04/2026 10:07:56 INFO [600000010] Response body = {"batch_info":{"id":"REPORT_DAILY_001","size":5},"records":[{"tripId":"TRIP_RPT_A1","revenue":1250.00,"latitude":25.5941,"longitude":85.1376,"geoPointArray":[25.5941,85.1376]},{"tripId":"TRIP_RPT_A2","revenue":890.50,"latitude":30.7333,"longitude":76.7794,"geoPointArray":[30.7333,76.7794]},{"tripId":"TRIP_RPT_A3","revenue":2100.00,"latitude":8.5241,"longitude":76.9366,"geoPointArray":[8.5241,76.9366]},{"tripId":"TRIP_RPT_A4","revenue":450.25,"latitude":23.8103,"longitude":91.4125,"geoPointArray":[23.8103,91.4125]},{"tripId":"TRIP_RPT_A5","revenue":3200.00,"latitude":10.8505,"longitude":76.2711,"geoPointArray":[10.8505,76.2711]}]}
+02/04/2026 10:07:56 INFO [600000010] POLL Response statusCode = 200
+02/04/2026 10:06:00 INFO [600000007] POLL Request: from 192.168.50.25:8080, method = GET, path = /consumers/driver_service/instances/driver_inst_05/records
+02/04/2026 10:06:01 INFO [600000007] Response body = {"batch_info":{"id":"DRIVER_BATCH_007","size":4},"records":[{"tripId":"TRIP_DRV_001","driverId":"DRV_123","latitude":22.5726,"longitude":88.3639,"geoPointArray":[22.5726,88.3639],"status":"ACTIVE"},{"tripId":"TRIP_DRV_002","driverId":"DRV_456","latitude":23.0225,"longitude":72.5714,"geoPointArray":[23.0225,72.5714],"status":"OFFLINE"},{"tripId":"TRIP_DRV_003","driverId":"DRV_789","latitude":26.9124,"longitude":75.7873,"geoPointArray":[26.9124,75.7873],"status":"ACTIVE"},{"tripId":"TRIP_DRV_004","driverId":"DRV_321","latitude":17.3850,"longitude":78.4867,"geoPointArray":[17.3850,78.4867],"status":"BUSY"}]}
+02/04/2026 10:06:01 INFO [600000007] POLL Response statusCode = 200
+02/04/2026 10:06:45 INFO [600000008] POLL Request: from 10.100.200.50:5000, method = GET, path = /consumers/notification_service/instances/notif_server_01/records
+02/04/2026 10:06:46 INFO [600000008] Response body = {"batch_info":{"id":"NOTIF_BATCH_88","size":1},"records":[{"tripId":"TRIP_NOTIF_555","message":"Trip completed successfully","latitude":11.0168,"longitude":76.9558,"geoPointArray":[11.0168,76.9558],"sentAt":"2026-02-04T10:06:45Z"}]}
+02/04/2026 10:06:46 INFO [600000008] POLL Response statusCode = 200
+
+02/04/2026 10:07:10 INFO [600000009] POLL Request: from 192.168.100.75:443, method = GET, path = /consumers/customer_support/instances/support_03/records
+02/04/2026 10:07:11 INFO [600000009] Response body = {"batch_info":{"id":"SUPPORT_TICKETS","size":2},"records":[{"tripId":"TRIP_ISSUE_101","customerId":"CUST_7890","issueType":"PAYMENT","latitude":15.3173,"longitude":75.7139,"geoPointArray":[15.3173,75.7139],"priority":"HIGH"},{"tripId":"TRIP_ISSUE_102","customerId":"CUST_4561","issueType":"ROUTE","latitude":21.1458,"longitude":79.0882,"geoPointArray":[21.1458,79.0882],"priority":"MEDIUM"}]}
+02/04/2026 10:07:11 INFO [600000009] POLL Response statusCode = 200
+
+02/04/2026 10:07:55 INFO [600000010] POLL Request: from 172.31.10.20:9443, method = GET, path = /consumers/reporting_engine/instances/report_gen_01/records
+02/04/2026 10:07:56 INFO [600000010] Response body = {"batch_info":{"id":"REPORT_DAILY_001","size":5},"records":[{"tripId":"TRIP_RPT_A1","revenue":1250.00,"latitude":25.5941,"longitude":85.1376,"geoPointArray":[25.5941,85.1376]},{"tripId":"TRIP_RPT_A2","revenue":890.50,"latitude":30.7333,"longitude":76.7794,"geoPointArray":[30.7333,76.7794]},{"tripId":"TRIP_RPT_A3","revenue":2100.00,"latitude":8.5241,"longitude":76.9366,"geoPointArray":[8.5241,76.9366]},{"tripId":"TRIP_RPT_A4","revenue":450.25,"latitude":23.8103,"longitude":91.4125,"geoPointArray":[23.8103,91.4125]},{"tripId":"TRIP_RPT_A5","revenue":3200.00,"latitude":10.8505,"longitude":76.2711,"geoPointArray":[10.8505,76.2711]}]}
+02/04/2026 10:07:56 INFO [600000010] POLL Response statusCode = 200
+02/04/2026 10:07:10 INFO [600000009] POLL Request: from 192.168.100.75:443, method = GET, path = /consumers/customer_support/instances/support_03/records
+02/04/2026 10:07:11 INFO [600000009] Response body = {"batch_info":{"id":"SUPPORT_TICKETS","size":2},"records":[{"tripId":"TRIP_ISSUE_101","customerId":"CUST_7890","issueType":"PAYMENT","latitude":15.3173,"longitude":75.7139,"geoPointArray":[15.3173,75.7139],"priority":"HIGH"},{"tripId":"TRIP_ISSUE_102","customerId":"CUST_4561","issueType":"ROUTE","latitude":21.1458,"longitude":79.0882,"geoPointArray":[21.1458,79.0882],"priority":"MEDIUM"}]}
+02/04/2026 10:07:11 INFO [600000009] POLL Response statusCode = 200
+
+02/04/2026 10:07:55 INFO [600000010] POLL Request: from 172.31.10.20:9443, method = GET, path = /consumers/reporting_engine/instances/report_gen_01/records
+02/04/2026 10:07:56 INFO [600000010] Response body = {"batch_info":{"id":"REPORT_DAILY_001","size":5},"records":[{"tripId":"TRIP_RPT_A1","revenue":1250.00,"latitude":25.5941,"longitude":85.1376,"geoPointArray":[25.5941,85.1376]},{"tripId":"TRIP_RPT_A2","revenue":890.50,"latitude":30.7333,"longitude":76.7794,"geoPointArray":[30.7333,76.7794]},{"tripId":"TRIP_RPT_A3","revenue":2100.00,"latitude":8.5241,"longitude":76.9366,"geoPointArray":[8.5241,76.9366]},{"tripId":"TRIP_RPT_A4","revenue":450.25,"latitude":23.8103,"longitude":91.4125,"geoPointArray":[23.8103,91.4125]},{"tripId":"TRIP_RPT_A5","revenue":3200.00,"latitude":10.8505,"longitude":76.2711,"geoPointArray":[10.8505,76.2711]}]}
+02/04/2026 10:07:56 INFO [600000010] POLL Response statusCode = 200
+02/04/2026 10:07:55 INFO [600000010] POLL Request: from 172.31.10.20:9443, method = GET, path = /consumers/reporting_engine/instances/report_gen_01/records
+02/04/2026 10:07:56 INFO [600000010] Response body = {"batch_info":{"id":"REPORT_DAILY_001","size":5},"records":[{"tripId":"TRIP_RPT_A1","revenue":1250.00,"latitude":25.5941,"longitude":85.1376,"geoPointArray":[25.5941,85.1376]},{"tripId":"TRIP_RPT_A2","revenue":890.50,"latitude":30.7333,"longitude":76.7794,"geoPointArray":[30.7333,76.7794]},{"tripId":"TRIP_RPT_A3","revenue":2100.00,"latitude":8.5241,"longitude":76.9366,"geoPointArray":[8.5241,76.9366]},{"tripId":"TRIP_RPT_A4","revenue":450.25,"latitude":23.8103,"longitude":91.4125,"geoPointArray":[23.8103,91.4125]},{"tripId":"TRIP_RPT_A5","revenue":3200.00,"latitude":10.8505,"longitude":76.2711,"geoPointArray":[10.8505,76.2711]}]}
+02/04/2026 10:07:56 INFO [600000010] POLL Response statusCode = 200
+02/04/2026 10:06:00 INFO [600000007] POLL Request: from 192.168.50.25:8080, method = GET, path = /consumers/driver_service/instances/driver_inst_05/records
+02/04/2026 10:06:01 INFO [600000007] Response body = {"batch_info":{"id":"DRIVER_BATCH_007","size":4},"records":[{"tripId":"TRIP_DRV_001","driverId":"DRV_123","latitude":22.5726,"longitude":88.3639,"geoPointArray":[22.5726,88.3639],"status":"ACTIVE"},{"tripId":"TRIP_DRV_002","driverId":"DRV_456","latitude":23.0225,"longitude":72.5714,"geoPointArray":[23.0225,72.5714],"status":"OFFLINE"},{"tripId":"TRIP_DRV_003","driverId":"DRV_789","latitude":26.9124,"longitude":75.7873,"geoPointArray":[26.9124,75.7873],"status":"ACTIVE"},{"tripId":"TRIP_DRV_004","driverId":"DRV_321","latitude":17.3850,"longitude":78.4867,"geoPointArray":[17.3850,78.4867],"status":"BUSY"}]}
+02/04/2026 10:06:01 INFO [600000007] POLL Response statusCode = 200
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,185 @@
+data_dir = "C:/log_platform/vector-data"
+
+# -------------------------------------------------------------------------
+# 1. SOURCE
+# -------------------------------------------------------------------------
+[sources.strimzi_logs]
+type = "file"
+include = ["C:/log_platform/logs/app.log"]
+read_from = "beginning"
+
+# -------------------------------------------------------------------------
+# 2. PARSE (ROBUST REGEX - FIXES NULL DATA)
+# -------------------------------------------------------------------------
+[transforms.parse_log_lines]
+type = "remap"
+inputs = ["strimzi_logs"]
+source = '''
+# 1. Robust Regex (Handles multiple spaces '\s+' safely)
+parsed_header, err = parse_regex(.message, r'^(?P<ts>.+?)\s+(?P<lvl>\w+)\s+.*?\[(?P<txId>\d+)\]\s+(?P<msgType>POLL Request|POLL Response|Response)(?P<rest>.*)')
+
+if err != null {
+    .parse_error = "header_mismatch"
+} else {
+    .eventTimestamp = parsed_header.ts
+    .transactionId = parsed_header.txId
+    .logLevel = parsed_header.lvl
+    .messageType = parsed_header.msgType
+
+    # 2. Conditional Parsing
+    if .messageType == "POLL Request" {
+        # Relaxed Regex: Uses \s* to ignore extra spaces around fields
+        req_data, err = parse_regex(parsed_header.rest, r':\s*from\s+(?P<src>.*?),\s+method\s+=\s+(?P<mth>.*?),\s+path\s+=\s+(?P<path>.*)')
+        
+        if err == null {
+            .temp_req_source = req_data.src
+            .temp_req_method = req_data.mth
+            .temp_req_path = req_data.path
+            
+            # Extract Consumer Group
+            group_data, err = parse_regex(.temp_req_path, r'/consumers/(?P<cg>[^/]+)/')
+            if err == null {
+                .temp_consumer_group = group_data.cg
+            } else {
+                .temp_consumer_group = "unknown"
+            }
+        } else {
+            .temp_req_source = "parse_error"
+        }
+
+    } else if .messageType == "Response" {
+        body_data, err = parse_regex(parsed_header.rest, r'body\s*=\s*(?P<json_str>\{.*\})')
+        if err == null {
+            .temp_resp_body = parse_json(body_data.json_str) ?? {}
+        }
+
+    } else if .messageType == "POLL Response" {
+        status_data, err = parse_regex(parsed_header.rest, r'statusCode\s*=\s*(?P<code>\d+)')
+        if err == null {
+            .temp_resp_code = status_data.code
+        }
+    }
+}
+'''
+
+# -------------------------------------------------------------------------
+# 3. AGGREGATE
+# -------------------------------------------------------------------------
+[transforms.aggregate_transaction]
+type = "reduce"
+inputs = ["parse_log_lines"]
+group_by = ["transactionId"]
+
+merge_strategies.temp_req_source = "retain"
+merge_strategies.temp_req_method = "retain"
+merge_strategies.temp_req_path = "retain"
+merge_strategies.temp_consumer_group = "retain"
+merge_strategies.temp_resp_body = "retain"
+merge_strategies.temp_resp_code = "retain"
+merge_strategies.eventTimestamp = "retain"
+
+ends_when = "exists(.temp_resp_code)" 
+expire_after_ms = 60000 
+
+# -------------------------------------------------------------------------
+# 4. FORMAT & CLEANUP (PII SCRUB FIX)
+# -------------------------------------------------------------------------
+[transforms.format_final_output]
+type = "remap"
+inputs = ["aggregate_transaction"]
+source = '''
+.transactionId = .transactionId
+.eventTimestamp = .eventTimestamp
+.consumerGroupId = .temp_consumer_group
+
+# Request Object
+.request = {}
+.request.clientSource = .temp_req_source
+.request.method = .temp_req_method
+# Strip trailing carriage returns ('\r')
+.request.urlPath = strip_whitespace(to_string(.temp_req_path) ?? "")
+
+# Response Object
+.response = {}
+.response.statusCode = .temp_resp_code
+
+# --- PII SCRUBBING LOGIC ---
+
+# 1. Copy the full body first (so we don't lose batch_info)
+.response.records = .temp_resp_body
+
+# 2. Scrub the inner list - FIXED: Using for loop instead of reduce
+if exists(.response.records.records) && is_array(.response.records.records) {
+    scrubbed_records = []
+    for_each(array!(.response.records.records)) -> |_index, elem| {
+        if is_object(elem) {
+            del(elem.geoPointArray)
+            del(elem.latitude)
+            del(elem.longitude)
+        }
+        scrubbed_records = push(scrubbed_records, elem)
+    }
+    .response.records.records = scrubbed_records
+}
+
+# Handle edge case where body itself is the array - FIXED: proper statement separation
+if is_array(.response.records) && !exists(.response.records.records) {
+    scrubbed_records = []
+    for_each(array!(.response.records)) -> |_index, elem| {
+        if is_object(elem) {
+            del(elem.geoPointArray)
+            del(elem.latitude)
+            del(elem.longitude)
+        }
+        scrubbed_records = push(scrubbed_records, elem)
+    }
+    .response.records = scrubbed_records
+}
+
+# Cleanup
+del(.temp_req_source)
+del(.temp_req_method)
+del(.temp_req_path)
+del(.temp_consumer_group)
+del(.temp_resp_body)
+del(.temp_resp_code)
+del(.message)
+del(.logLevel)
+del(.messageType)
+del(.source_type)
+del(.file)
+del(.host)
+del(.timestamp)
+del(.timestamp_end)
+del(.parse_error)
+'''
+
+# -------------------------------------------------------------------------
+# 5. SINKS
+# -------------------------------------------------------------------------
+[sinks.console]
+type = "console"
+inputs = ["format_final_output"]
+
+[sinks.console.encoding]
+codec = "json"
+json.pretty = true
+
+[sinks.s3]
+type = "aws_s3"
+inputs = ["format_final_output"]
+bucket = "alroy-log-platform-2026"
+region = "ap-south-1"
+# NOTE: We write to "logs/" directly so PowerShell can find it
+key_prefix = "logs/%Y/%m/%d/%H/%M/app.json.gz"
+compression = "gzip"
+
+# INSTANT UPLOAD SETTINGS ⚡
+[sinks.s3.batch]
+timeout_secs = 5        # Upload every 5 seconds (was 60)
+max_events = 10         # Or when 10 events collected
+max_bytes = 1048576     # Or when 1MB collected
+
+[sinks.s3.encoding]
+codec = "json"
+json.pretty = true
